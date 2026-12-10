@@ -1,0 +1,833 @@
+﻿RELATÓRIO CONSOLIDADO DO LOTE
+============================================================
+
+RESULTADO INDIVIDUAL DE CADA ARQUIVO
+Arquivo              LLM  Nível  Compila  Avaliado  Nota    Pontos
+-------------------  ---  -----  -------  --------  ------  ------
+gemini_c01_r01.puml  -    -      NÃO      sim       79.57%  74/93 
+gemini_c01_r02.puml  -    -      NÃO      sim       78.49%  73/93 
+gemini_c01_r03.puml  -    -      NÃO      sim       79.57%  74/93 
+gemini_c01_r04.puml  -    -      NÃO      sim       78.49%  73/93 
+gemini_c01_r05.puml  -    -      NÃO      sim       77.42%  72/93 
+gemini_c01_r06.puml  -    -      NÃO      sim       63.44%  59/93 
+gemini_c01_r07.puml  -    -      NÃO      sim       65.59%  61/93 
+gemini_c01_r08.puml  -    -      NÃO      sim       79.57%  74/93 
+gemini_c01_r09.puml  -    -      NÃO      sim       63.44%  59/93 
+gemini_c01_r10.puml  -    -      NÃO      sim       78.49%  73/93 
+
+CAUSAS E DIFERENÇAS AGREGADAS
+Categoria                                 Arquivos afetados  Ocorrências
+----------------------------------------  -----------------  -----------
+Entidades omitidas                                        3            3
+Atributos omitidos                                        0            0
+Atributos simples agrupados em composto                  10           20
+Atributos compostos separados em simples                  0            0
+Relacionamentos omitidos                                  4            4
+Tipos de entidade incorretos                              7            7
+Tipos de atributo incorretos                             10           70
+Chaves primárias incorretas                              10           50
+Marcação multivalorada incorreta                         10           10
+Marcação composta incorreta                               0            0
+Marcação derivada incorreta                              10           10
+Cardinalidades incorretas                                10           34
+Entidades extras                                          3            3
+Atributos extras                                         10           12
+Relacionamentos extras                                    5            7
+
+Arquivos afetados por causa:
+  Entidades omitidas: gemini_c01_r06.puml, gemini_c01_r07.puml, gemini_c01_r09.puml
+  Atributos simples agrupados em composto: gemini_c01_r01.puml, gemini_c01_r02.puml, gemini_c01_r03.puml, gemini_c01_r04.puml, gemini_c01_r05.puml, gemini_c01_r06.puml, gemini_c01_r07.puml, gemini_c01_r08.puml, gemini_c01_r09.puml, gemini_c01_r10.puml
+  Relacionamentos omitidos: gemini_c01_r05.puml, gemini_c01_r06.puml, gemini_c01_r07.puml, gemini_c01_r09.puml
+  Tipos de entidade incorretos: gemini_c01_r01.puml, gemini_c01_r02.puml, gemini_c01_r03.puml, gemini_c01_r04.puml, gemini_c01_r05.puml, gemini_c01_r08.puml, gemini_c01_r10.puml
+  Tipos de atributo incorretos: gemini_c01_r01.puml, gemini_c01_r02.puml, gemini_c01_r03.puml, gemini_c01_r04.puml, gemini_c01_r05.puml, gemini_c01_r06.puml, gemini_c01_r07.puml, gemini_c01_r08.puml, gemini_c01_r09.puml, gemini_c01_r10.puml
+  Chaves primárias incorretas: gemini_c01_r01.puml, gemini_c01_r02.puml, gemini_c01_r03.puml, gemini_c01_r04.puml, gemini_c01_r05.puml, gemini_c01_r06.puml, gemini_c01_r07.puml, gemini_c01_r08.puml, gemini_c01_r09.puml, gemini_c01_r10.puml
+  Marcação multivalorada incorreta: gemini_c01_r01.puml, gemini_c01_r02.puml, gemini_c01_r03.puml, gemini_c01_r04.puml, gemini_c01_r05.puml, gemini_c01_r06.puml, gemini_c01_r07.puml, gemini_c01_r08.puml, gemini_c01_r09.puml, gemini_c01_r10.puml
+  Marcação derivada incorreta: gemini_c01_r01.puml, gemini_c01_r02.puml, gemini_c01_r03.puml, gemini_c01_r04.puml, gemini_c01_r05.puml, gemini_c01_r06.puml, gemini_c01_r07.puml, gemini_c01_r08.puml, gemini_c01_r09.puml, gemini_c01_r10.puml
+  Cardinalidades incorretas: gemini_c01_r01.puml, gemini_c01_r02.puml, gemini_c01_r03.puml, gemini_c01_r04.puml, gemini_c01_r05.puml, gemini_c01_r06.puml, gemini_c01_r07.puml, gemini_c01_r08.puml, gemini_c01_r09.puml, gemini_c01_r10.puml
+  Entidades extras: gemini_c01_r06.puml, gemini_c01_r07.puml, gemini_c01_r09.puml
+  Atributos extras: gemini_c01_r01.puml, gemini_c01_r02.puml, gemini_c01_r03.puml, gemini_c01_r04.puml, gemini_c01_r05.puml, gemini_c01_r06.puml, gemini_c01_r07.puml, gemini_c01_r08.puml, gemini_c01_r09.puml, gemini_c01_r10.puml
+  Relacionamentos extras: gemini_c01_r03.puml, gemini_c01_r05.puml, gemini_c01_r06.puml, gemini_c01_r07.puml, gemini_c01_r09.puml
+
+RESUMO POR GRUPO
+LLM  Nível  Exec.  Compila %  Aval.  Nota média  DP   Mín   Máx   Omis.  Simples/comp.  Comp./simples  Tipo  Card.  Extras  Rel. %  Card. %
+---  -----  -----  ---------  -----  ----------  ---  ----  ----  -----  -------------  -------------  ----  -----  ------  ------  -------
+-    -      10     0.0        10     74.4        7.1  63.4  79.6  0.7    2              0              7.7   3.4    2.2     93.3    47.5   
+
+Nota = pontos corretos / pontos máximos do gabarito × 100. Omis./Tipo/Card./Extras = média de falhas por diagrama avaliado. Simples/comp. = simples agrupados em composto; Comp./simples = composto separado em simples. Essas diferenças não são omissões/extras agregados.
+Rel. % = cobertura média; Card. % = acerto médio dos lados esperados; relacionamentos e cardinalidades também compõem a nota.
+
+DETALHAMENTO INDIVIDUAL
+
+--- cenario_01\gemini_c01_r01.puml ---
+Compila no PlantUML: NÃO
+  Some diagram description contains errors
+NOTA FINAL: 79.57% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 74 / 93
+
+Dicionário: versão 1.1 | SHA256 2b2de24bda29dba093393a1fd9de058dc1fd8a3e6ea00981b464c21fb9b8c8b6
+Entidades e atributos
+  [+] Agencia <- Agencia (sim. 1.00; nome normalizado) 11.00 / 12.00
+        tipo forte/fraca: ok
+        - nome_agencia <- nome <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - cidade_agencia <- cidade (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - fundos <- fundos (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Cliente <- Cliente (sim. 1.00; nome normalizado) 7.00 / 16.00
+        tipo forte/fraca: ok
+        - seguro_social <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_cliente <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - rua_cliente: NÃO ENCONTRADO
+        - cidade_cliente: NÃO ENCONTRADO
+  [+] Empregado <- Empregado (sim. 1.00; nome normalizado) 21.00 / 24.00
+        tipo forte/fraca: ok
+        - seguro_social_empregado <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_empregado <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - numero_telefone <- telefone (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome_dependente <- nomes_dependentes <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ERRO, composto=ok, derivado=ok] +3.00
+        - data_inicio <- data_contratacao (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - tempo_servico <- tempo_trabalho <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ERRO] +3.00
+  [+] Conta <- Conta (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_conta <- numero <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - saldo <- saldo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Emprestimo <- Emprestimo (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_emprestimo <- numero <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - total <- montante_emprestado (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Pagamento <- Pagamento (sim. 1.00; nome normalizado) 12.00 / 13.00
+        tipo forte/fraca: ERRO
+        - numero_pagamento <- numero_parcela <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - data_pagamento <- data (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - total_pagamento <- montante (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 6/6 | Omitidos: 0 | Extras: 0
+  Lados corretos: 7/12 | Cobertura: 100.0% | Acerto de cardinalidades: 58.3%
+  [+] Agencia – Emprestimo (agencia_emprestimo) <- Emprestimo – Agencia (origina_em) lados corretos: 1/2 | pontos: 1/2
+        gabarito: Agencia=1..1, Emprestimo=0..N | avaliado: Agencia=1..1, Emprestimo=1..N
+  [+] Cliente – Emprestimo (devedor) <- Cliente – Emprestimo (contrai) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Emprestimo=0..N | avaliado: Cliente=0..N, Emprestimo=1..N
+  [+] Emprestimo – Pagamento (pagamento_emprestimo) <- Emprestimo – Pagamento (possui) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Emprestimo=1..1, Pagamento=0..N | avaliado: Emprestimo=1..1, Pagamento=0..N
+  [+] Cliente – Conta (depositante) <- Cliente – Conta (possui) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Conta=0..N | avaliado: Cliente=0..N, Conta=1..N
+  [+] Empregado – Cliente (agente_cliente) <- Empregado – Cliente (atende) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Empregado=0..1, Cliente=0..N | avaliado: Empregado=0..1, Cliente=0..N
+  [+] Empregado – Empregado (trabalha_para) <- Empregado – Empregado (supervisiona) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Empregado=0..1, Empregado=0..N | avaliado: Empregado=0..1, Empregado=0..N
+
+Falhas identificadas
+  * Tipo de atributo incorreto: Agencia.nome_agencia — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Cliente.seguro_social — identificador: gabarito=sim, avaliado=não
+  * Atributo omitido: Cliente.rua_cliente
+  * Atributo omitido: Cliente.cidade_cliente
+  * Atributo extra (possível alucinação): Cliente.endereco
+  * Tipo de atributo incorreto: Empregado.seguro_social_empregado — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.nome_dependente — multivalorado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.tempo_servico — derivado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Conta.numero_conta — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Emprestimo.numero_emprestimo — identificador: gabarito=sim, avaliado=não
+  * Tipo de entidade incorreto: Pagamento — gabarito: fraca; avaliado: forte
+  * Cardinalidade incorreta: Agencia – Emprestimo (agencia_emprestimo) — gabarito: Agencia=1..1, Emprestimo=0..N; avaliado: Agencia=1..1, Emprestimo=1..N
+  * Cardinalidade invertida: Cliente – Emprestimo (devedor) — gabarito: Cliente=1..N, Emprestimo=0..N; avaliado: Cliente=0..N, Emprestimo=1..N
+  * Cardinalidade invertida: Cliente – Conta (depositante) — gabarito: Cliente=1..N, Conta=0..N; avaliado: Cliente=0..N, Conta=1..N
+  Resumo: 2 omissão(ões), 8 erro(s) de tipo, 3 erro(s) de cardinalidade, 1 elemento(s) extra(s)
+
+Diferenças estruturais em relação ao gabarito
+  * Cliente.endereco foi declarado como atributo composto (endereco: rua, cidade) e pode representar os atributos simples esperados Cliente.rua_cliente, Cliente.cidade_cliente; isso é uma diferença de representação em relação ao gabarito, não uma penalidade adicional.
+
+--- cenario_01\gemini_c01_r02.puml ---
+Compila no PlantUML: NÃO
+  Some diagram description contains errors
+NOTA FINAL: 78.49% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 73 / 93
+
+Dicionário: versão 1.1 | SHA256 2b2de24bda29dba093393a1fd9de058dc1fd8a3e6ea00981b464c21fb9b8c8b6
+Entidades e atributos
+  [+] Agencia <- Agencia (sim. 1.00; nome normalizado) 11.00 / 12.00
+        tipo forte/fraca: ok
+        - nome_agencia <- nome <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - cidade_agencia <- cidade (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - fundos <- fundos (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Cliente <- Cliente (sim. 1.00; nome normalizado) 7.00 / 16.00
+        tipo forte/fraca: ok
+        - seguro_social <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_cliente <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - rua_cliente: NÃO ENCONTRADO
+        - cidade_cliente: NÃO ENCONTRADO
+  [+] Empregado <- Empregado (sim. 1.00; nome normalizado) 21.00 / 24.00
+        tipo forte/fraca: ok
+        - seguro_social_empregado <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_empregado <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - numero_telefone <- telefone (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome_dependente <- nomes_dependentes <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ERRO, composto=ok, derivado=ok] +3.00
+        - data_inicio <- data_contratacao (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - tempo_servico <- tempo_trabalho <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ERRO] +3.00
+  [+] Conta <- Conta (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_conta <- numero <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - saldo <- saldo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Emprestimo <- Emprestimo (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_emprestimo <- numero <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - total <- montante_emprestado (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Pagamento <- Pagamento (sim. 1.00; nome normalizado) 12.00 / 13.00
+        tipo forte/fraca: ERRO
+        - numero_pagamento <- numero_parcela <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - data_pagamento <- data (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - total_pagamento <- montante (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 6/6 | Omitidos: 0 | Extras: 0
+  Lados corretos: 6/12 | Cobertura: 100.0% | Acerto de cardinalidades: 50.0%
+  [+] Agencia – Emprestimo (agencia_emprestimo) <- Agencia – Emprestimo (origina) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Agencia=1..1, Emprestimo=0..N | avaliado: Agencia=1..1, Emprestimo=0..N
+  [+] Cliente – Emprestimo (devedor) <- Cliente – Emprestimo (contrai) lados corretos: 1/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Emprestimo=0..N | avaliado: Cliente=0..N, Emprestimo=0..N
+  [+] Emprestimo – Pagamento (pagamento_emprestimo) <- Emprestimo – Pagamento (recebe) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Emprestimo=1..1, Pagamento=0..N | avaliado: Emprestimo=1..1, Pagamento=0..N
+  [+] Cliente – Conta (depositante) <- Cliente – Conta (possui) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Conta=0..N | avaliado: Cliente=0..N, Conta=1..N
+  [+] Empregado – Cliente (agente_cliente) <- Cliente – Empregado (atende) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Empregado=0..1, Cliente=0..N | avaliado: Empregado=0..N, Cliente=0..1
+  [+] Empregado – Empregado (trabalha_para) <- Empregado – Empregado (supervisiona) lados corretos: 1/2 | pontos: 1/2
+        gabarito: Empregado=0..1, Empregado=0..N | avaliado: Empregado=1..1, Empregado=0..N
+
+Falhas identificadas
+  * Tipo de atributo incorreto: Agencia.nome_agencia — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Cliente.seguro_social — identificador: gabarito=sim, avaliado=não
+  * Atributo omitido: Cliente.rua_cliente
+  * Atributo omitido: Cliente.cidade_cliente
+  * Atributo extra (possível alucinação): Cliente.endereco
+  * Tipo de atributo incorreto: Empregado.seguro_social_empregado — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.nome_dependente — multivalorado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.tempo_servico — derivado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Conta.numero_conta — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Emprestimo.numero_emprestimo — identificador: gabarito=sim, avaliado=não
+  * Tipo de entidade incorreto: Pagamento — gabarito: fraca; avaliado: forte
+  * Cardinalidade incorreta: Cliente – Emprestimo (devedor) — gabarito: Cliente=1..N, Emprestimo=0..N; avaliado: Cliente=0..N, Emprestimo=0..N
+  * Cardinalidade invertida: Cliente – Conta (depositante) — gabarito: Cliente=1..N, Conta=0..N; avaliado: Cliente=0..N, Conta=1..N
+  * Cardinalidade invertida: Empregado – Cliente (agente_cliente) — gabarito: Empregado=0..1, Cliente=0..N; avaliado: Empregado=0..N, Cliente=0..1
+  * Cardinalidade incorreta: Empregado – Empregado (trabalha_para) — gabarito: Empregado=0..1, Empregado=0..N; avaliado: Empregado=1..1, Empregado=0..N
+  Resumo: 2 omissão(ões), 8 erro(s) de tipo, 4 erro(s) de cardinalidade, 1 elemento(s) extra(s)
+
+Diferenças estruturais em relação ao gabarito
+  * Cliente.endereco foi declarado como atributo composto (endereco: rua, cidade) e pode representar os atributos simples esperados Cliente.rua_cliente, Cliente.cidade_cliente; isso é uma diferença de representação em relação ao gabarito, não uma penalidade adicional.
+
+--- cenario_01\gemini_c01_r03.puml ---
+Compila no PlantUML: NÃO
+  Some diagram description contains errors
+NOTA FINAL: 79.57% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 74 / 93
+
+Dicionário: versão 1.1 | SHA256 2b2de24bda29dba093393a1fd9de058dc1fd8a3e6ea00981b464c21fb9b8c8b6
+Entidades e atributos
+  [+] Agencia <- Agencia (sim. 1.00; nome normalizado) 11.00 / 12.00
+        tipo forte/fraca: ok
+        - nome_agencia <- nome <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - cidade_agencia <- cidade (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - fundos <- fundos (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Cliente <- Cliente (sim. 1.00; nome normalizado) 7.00 / 16.00
+        tipo forte/fraca: ok
+        - seguro_social <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_cliente <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - rua_cliente: NÃO ENCONTRADO
+        - cidade_cliente: NÃO ENCONTRADO
+  [+] Empregado <- Empregado (sim. 1.00; nome normalizado) 21.00 / 24.00
+        tipo forte/fraca: ok
+        - seguro_social_empregado <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_empregado <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - numero_telefone <- telefone (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome_dependente <- nomes_dependentes <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ERRO, composto=ok, derivado=ok] +3.00
+        - data_inicio <- data_contratacao (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - tempo_servico <- tempo_trabalho <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ERRO] +3.00
+  [+] Conta <- Conta (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_conta <- numero_conta <> (sim. 1.00; nome normalizado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - saldo <- saldo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Emprestimo <- Emprestimo (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_emprestimo <- numero_emprestimo <> (sim. 1.00; nome normalizado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - total <- montante (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Pagamento <- Pagamento (sim. 1.00; nome normalizado) 12.00 / 13.00
+        tipo forte/fraca: ERRO
+        - numero_pagamento <- numero_parcela <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - data_pagamento <- data (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - total_pagamento <- montante (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 6/6 | Omitidos: 0 | Extras: 2
+  Lados corretos: 8/12 | Cobertura: 100.0% | Acerto de cardinalidades: 66.7%
+  [+] Agencia – Emprestimo (agencia_emprestimo) <- Agencia – Emprestimo (origina) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Agencia=1..1, Emprestimo=0..N | avaliado: Agencia=1..1, Emprestimo=0..N
+  [+] Cliente – Emprestimo (devedor) <- Cliente – Emprestimo (contrai) lados corretos: 1/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Emprestimo=0..N | avaliado: Cliente=0..1, Emprestimo=0..N
+  [+] Emprestimo – Pagamento (pagamento_emprestimo) <- Emprestimo – Pagamento (registra) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Emprestimo=1..1, Pagamento=0..N | avaliado: Emprestimo=1..1, Pagamento=0..N
+  [+] Cliente – Conta (depositante) <- Cliente – Conta (possui) lados corretos: 1/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Conta=0..N | avaliado: Cliente=0..1, Conta=0..N
+  [+] Empregado – Cliente (agente_cliente) <- Cliente – Empregado (atende) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Empregado=0..1, Cliente=0..N | avaliado: Empregado=0..N, Cliente=0..1
+  [+] Empregado – Empregado (trabalha_para) <- Empregado – Empregado (supervisiona) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Empregado=0..1, Empregado=0..N | avaliado: Empregado=0..1, Empregado=0..N
+
+Falhas identificadas
+  * Tipo de atributo incorreto: Agencia.nome_agencia — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Cliente.seguro_social — identificador: gabarito=sim, avaliado=não
+  * Atributo omitido: Cliente.rua_cliente
+  * Atributo omitido: Cliente.cidade_cliente
+  * Atributo extra (possível alucinação): Cliente.endereco
+  * Tipo de atributo incorreto: Empregado.seguro_social_empregado — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.nome_dependente — multivalorado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.tempo_servico — derivado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Conta.numero_conta — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Emprestimo.numero_emprestimo — identificador: gabarito=sim, avaliado=não
+  * Tipo de entidade incorreto: Pagamento — gabarito: fraca; avaliado: forte
+  * Cardinalidade incorreta: Cliente – Emprestimo (devedor) — gabarito: Cliente=1..N, Emprestimo=0..N; avaliado: Cliente=0..1, Emprestimo=0..N
+  * Cardinalidade incorreta: Cliente – Conta (depositante) — gabarito: Cliente=1..N, Conta=0..N; avaliado: Cliente=0..1, Conta=0..N
+  * Cardinalidade invertida: Empregado – Cliente (agente_cliente) — gabarito: Empregado=0..1, Cliente=0..N; avaliado: Empregado=0..N, Cliente=0..1
+  * Relacionamento extra (possível alucinação): Cliente – Conta (pertence)
+  * Relacionamento extra (possível alucinação): Cliente – Emprestimo (deve)
+  Resumo: 2 omissão(ões), 8 erro(s) de tipo, 3 erro(s) de cardinalidade, 3 elemento(s) extra(s)
+
+Diferenças estruturais em relação ao gabarito
+  * Cliente.endereco foi declarado como atributo composto (endereco: rua, cidade) e pode representar os atributos simples esperados Cliente.rua_cliente, Cliente.cidade_cliente; isso é uma diferença de representação em relação ao gabarito, não uma penalidade adicional.
+
+--- cenario_01\gemini_c01_r04.puml ---
+Compila no PlantUML: NÃO
+  Some diagram description contains errors
+NOTA FINAL: 78.49% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 73 / 93
+
+Dicionário: versão 1.1 | SHA256 2b2de24bda29dba093393a1fd9de058dc1fd8a3e6ea00981b464c21fb9b8c8b6
+Entidades e atributos
+  [+] Agencia <- Agencia (sim. 1.00; nome normalizado) 11.00 / 12.00
+        tipo forte/fraca: ok
+        - nome_agencia <- nome <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - cidade_agencia <- cidade (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - fundos <- fundos (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Cliente <- Cliente (sim. 1.00; nome normalizado) 7.00 / 16.00
+        tipo forte/fraca: ok
+        - seguro_social <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_cliente <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - rua_cliente: NÃO ENCONTRADO
+        - cidade_cliente: NÃO ENCONTRADO
+  [+] Empregado <- Empregado (sim. 1.00; nome normalizado) 21.00 / 24.00
+        tipo forte/fraca: ok
+        - seguro_social_empregado <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_empregado <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - numero_telefone <- telefone (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome_dependente <- dependentes <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ERRO, composto=ok, derivado=ok] +3.00
+        - data_inicio <- data_contratacao (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - tempo_servico <- tempo_trabalho <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ERRO] +3.00
+  [+] Conta <- Conta (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_conta <- numero <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - saldo <- saldo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Emprestimo <- Emprestimo (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_emprestimo <- numero <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - total <- montante_emprestado (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Pagamento <- Pagamento (sim. 1.00; nome normalizado) 12.00 / 13.00
+        tipo forte/fraca: ERRO
+        - numero_pagamento <- numero_parcela <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - data_pagamento <- data (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - total_pagamento <- montante (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 6/6 | Omitidos: 0 | Extras: 0
+  Lados corretos: 5/12 | Cobertura: 100.0% | Acerto de cardinalidades: 41.7%
+  [+] Agencia – Emprestimo (agencia_emprestimo) <- Emprestimo – Agencia (origina) lados corretos: 1/2 | pontos: 1/2
+        gabarito: Agencia=1..1, Emprestimo=0..N | avaliado: Agencia=1..1, Emprestimo=1..N
+  [+] Cliente – Emprestimo (devedor) <- Cliente – Emprestimo (deve) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Emprestimo=0..N | avaliado: Cliente=0..N, Emprestimo=1..N
+  [+] Emprestimo – Pagamento (pagamento_emprestimo) <- Emprestimo – Pagamento (recebe) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Emprestimo=1..1, Pagamento=0..N | avaliado: Emprestimo=1..1, Pagamento=0..N
+  [+] Cliente – Conta (depositante) <- Cliente – Conta (possui) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Conta=0..N | avaliado: Cliente=0..N, Conta=1..N
+  [+] Empregado – Cliente (agente_cliente) <- Empregado – Cliente (atende) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Empregado=0..1, Cliente=0..N | avaliado: Empregado=0..N, Cliente=0..1
+  [+] Empregado – Empregado (trabalha_para) <- Empregado – Empregado (supervisiona) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Empregado=0..1, Empregado=0..N | avaliado: Empregado=0..1, Empregado=0..N
+
+Falhas identificadas
+  * Tipo de atributo incorreto: Agencia.nome_agencia — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Cliente.seguro_social — identificador: gabarito=sim, avaliado=não
+  * Atributo omitido: Cliente.rua_cliente
+  * Atributo omitido: Cliente.cidade_cliente
+  * Atributo extra (possível alucinação): Cliente.endereco
+  * Tipo de atributo incorreto: Empregado.seguro_social_empregado — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.nome_dependente — multivalorado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.tempo_servico — derivado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Conta.numero_conta — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Emprestimo.numero_emprestimo — identificador: gabarito=sim, avaliado=não
+  * Tipo de entidade incorreto: Pagamento — gabarito: fraca; avaliado: forte
+  * Cardinalidade incorreta: Agencia – Emprestimo (agencia_emprestimo) — gabarito: Agencia=1..1, Emprestimo=0..N; avaliado: Agencia=1..1, Emprestimo=1..N
+  * Cardinalidade invertida: Cliente – Emprestimo (devedor) — gabarito: Cliente=1..N, Emprestimo=0..N; avaliado: Cliente=0..N, Emprestimo=1..N
+  * Cardinalidade invertida: Cliente – Conta (depositante) — gabarito: Cliente=1..N, Conta=0..N; avaliado: Cliente=0..N, Conta=1..N
+  * Cardinalidade invertida: Empregado – Cliente (agente_cliente) — gabarito: Empregado=0..1, Cliente=0..N; avaliado: Empregado=0..N, Cliente=0..1
+  Resumo: 2 omissão(ões), 8 erro(s) de tipo, 4 erro(s) de cardinalidade, 1 elemento(s) extra(s)
+
+Diferenças estruturais em relação ao gabarito
+  * Cliente.endereco foi declarado como atributo composto (endereco: rua, cidade) e pode representar os atributos simples esperados Cliente.rua_cliente, Cliente.cidade_cliente; isso é uma diferença de representação em relação ao gabarito, não uma penalidade adicional.
+
+--- cenario_01\gemini_c01_r05.puml ---
+Compila no PlantUML: NÃO
+  Some diagram description contains errors
+NOTA FINAL: 77.42% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 72 / 93
+
+Dicionário: versão 1.1 | SHA256 2b2de24bda29dba093393a1fd9de058dc1fd8a3e6ea00981b464c21fb9b8c8b6
+Entidades e atributos
+  [+] Agencia <- Agencia (sim. 1.00; nome normalizado) 11.00 / 12.00
+        tipo forte/fraca: ok
+        - nome_agencia <- nome_agencia <> (sim. 1.00; nome normalizado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - cidade_agencia <- cidade (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - fundos <- fundos (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Cliente <- Cliente (sim. 1.00; nome normalizado) 7.00 / 16.00
+        tipo forte/fraca: ok
+        - seguro_social <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_cliente <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - rua_cliente: NÃO ENCONTRADO
+        - cidade_cliente: NÃO ENCONTRADO
+  [+] Empregado <- Empregado (sim. 1.00; nome normalizado) 21.00 / 24.00
+        tipo forte/fraca: ok
+        - seguro_social_empregado <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_empregado <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - numero_telefone <- telefone (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome_dependente <- dependentes <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ERRO, composto=ok, derivado=ok] +3.00
+        - data_inicio <- data_contratacao (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - tempo_servico <- tempo_trabalho <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ERRO] +3.00
+  [+] Conta <- Conta (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_conta <- numero_conta <> (sim. 1.00; nome normalizado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - saldo <- saldo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Emprestimo <- Emprestimo (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_emprestimo <- numero_emprestimo <> (sim. 1.00; nome normalizado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - total <- montante (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Pagamento <- Pagamento (sim. 1.00; nome normalizado) 12.00 / 13.00
+        tipo forte/fraca: ERRO
+        - numero_pagamento <- numero_parcela <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - data_pagamento <- data (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - total_pagamento <- montante (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 5/6 | Omitidos: 1 | Extras: 1
+  Lados corretos: 5/12 | Cobertura: 83.3% | Acerto de cardinalidades: 41.7%
+  [x] Agencia – Emprestimo (agencia_emprestimo): NÃO ENCONTRADO
+  [+] Cliente – Emprestimo (devedor) <- Cliente – Emprestimo (contrai) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Emprestimo=0..N | avaliado: Cliente=0..N, Emprestimo=1..N
+  [+] Emprestimo – Pagamento (pagamento_emprestimo) <- Emprestimo – Pagamento (recebe) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Emprestimo=1..1, Pagamento=0..N | avaliado: Emprestimo=1..1, Pagamento=0..N
+  [+] Cliente – Conta (depositante) <- Cliente – Conta (possui) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Conta=0..N | avaliado: Cliente=0..N, Conta=1..N
+  [+] Empregado – Cliente (agente_cliente) <- Cliente – Empregado (atende) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Empregado=0..1, Cliente=0..N | avaliado: Empregado=0..1, Cliente=0..N
+  [+] Empregado – Empregado (trabalha_para) <- Empregado – Empregado (supervisiona) lados corretos: 1/2 | pontos: 1/2
+        gabarito: Empregado=0..1, Empregado=0..N | avaliado: Empregado=1..1, Empregado=0..N
+
+Falhas identificadas
+  * Tipo de atributo incorreto: Agencia.nome_agencia — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Cliente.seguro_social — identificador: gabarito=sim, avaliado=não
+  * Atributo omitido: Cliente.rua_cliente
+  * Atributo omitido: Cliente.cidade_cliente
+  * Atributo extra (possível alucinação): Cliente.endereco
+  * Tipo de atributo incorreto: Empregado.seguro_social_empregado — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.nome_dependente — multivalorado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.tempo_servico — derivado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Conta.numero_conta — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Emprestimo.numero_emprestimo — identificador: gabarito=sim, avaliado=não
+  * Tipo de entidade incorreto: Pagamento — gabarito: fraca; avaliado: forte
+  * Relacionamento omitido: Agencia – Emprestimo (agencia_emprestimo) — não há relacionamento entre Agencia e Emprestimo
+  * Cardinalidade invertida: Cliente – Emprestimo (devedor) — gabarito: Cliente=1..N, Emprestimo=0..N; avaliado: Cliente=0..N, Emprestimo=1..N
+  * Cardinalidade invertida: Cliente – Conta (depositante) — gabarito: Cliente=1..N, Conta=0..N; avaliado: Cliente=0..N, Conta=1..N
+  * Cardinalidade incorreta: Empregado – Empregado (trabalha_para) — gabarito: Empregado=0..1, Empregado=0..N; avaliado: Empregado=1..1, Empregado=0..N
+  * Relacionamento extra (possível alucinação): Empregado – Emprestimo (origina)
+  Resumo: 3 omissão(ões), 8 erro(s) de tipo, 3 erro(s) de cardinalidade, 2 elemento(s) extra(s)
+
+Diferenças estruturais em relação ao gabarito
+  * Cliente.endereco foi declarado como atributo composto (endereco: rua, cidade) e pode representar os atributos simples esperados Cliente.rua_cliente, Cliente.cidade_cliente; isso é uma diferença de representação em relação ao gabarito, não uma penalidade adicional.
+
+--- cenario_01\gemini_c01_r06.puml ---
+Compila no PlantUML: NÃO
+  Some diagram description contains errors
+NOTA FINAL: 63.44% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 59 / 93
+
+Dicionário: versão 1.1 | SHA256 2b2de24bda29dba093393a1fd9de058dc1fd8a3e6ea00981b464c21fb9b8c8b6
+Entidades e atributos
+  [+] Agencia <- Agencia (sim. 1.00; nome normalizado) 11.00 / 12.00
+        tipo forte/fraca: ok
+        - nome_agencia <- nome <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - cidade_agencia <- cidade (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - fundos <- fundos (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Cliente <- Cliente (sim. 1.00; nome normalizado) 7.00 / 16.00
+        tipo forte/fraca: ok
+        - seguro_social <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_cliente <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - rua_cliente: NÃO ENCONTRADO
+        - cidade_cliente: NÃO ENCONTRADO
+  [+] Empregado <- Empregado (sim. 1.00; nome normalizado) 21.00 / 24.00
+        tipo forte/fraca: ok
+        - seguro_social_empregado <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_empregado <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - numero_telefone <- telefone (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome_dependente <- dependentes <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ERRO, composto=ok, derivado=ok] +3.00
+        - data_inicio <- data_contratacao (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - tempo_servico <- tempo_trabalho <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ERRO] +3.00
+  [+] Conta <- Conta (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_conta <- numero <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - saldo <- saldo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Emprestimo <- Emprestimo (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_emprestimo <- numero <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - total <- montante_emprestado (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [x] Pagamento: NÃO ENCONTRADA (0.00 / 13.00)
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 5/6 | Omitidos: 1 | Extras: 1
+  Lados corretos: 2/12 | Cobertura: 83.3% | Acerto de cardinalidades: 16.7%
+  [+] Agencia – Emprestimo (agencia_emprestimo) <- Agencia – Emprestimo (origina) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Agencia=1..1, Emprestimo=0..N | avaliado: Agencia=1..1, Emprestimo=0..N
+  [+] Cliente – Emprestimo (devedor) <- Cliente – Emprestimo (contrai) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Emprestimo=0..N | avaliado: Cliente=0..N, Emprestimo=1..N
+  [x] Emprestimo – Pagamento (pagamento_emprestimo): NÃO ENCONTRADO
+  [+] Cliente – Conta (depositante) <- Cliente – Conta (possui) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Conta=0..N | avaliado: Cliente=0..N, Conta=1..N
+  [+] Empregado – Cliente (agente_cliente) <- Empregado – Cliente (atende) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Empregado=0..1, Cliente=0..N | avaliado: Empregado=0..N, Cliente=0..1
+  [+] Empregado – Empregado (trabalha_para) <- Empregado – Empregado (supervisiona) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Empregado=0..1, Empregado=0..N | avaliado: Empregado=0..N, Empregado=0..1
+
+Falhas identificadas
+  * Tipo de atributo incorreto: Agencia.nome_agencia — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Cliente.seguro_social — identificador: gabarito=sim, avaliado=não
+  * Atributo omitido: Cliente.rua_cliente
+  * Atributo omitido: Cliente.cidade_cliente
+  * Atributo extra (possível alucinação): Cliente.endereco
+  * Atributo extra (possível alucinação): Cliente.telefone
+  * Tipo de atributo incorreto: Empregado.seguro_social_empregado — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.nome_dependente — multivalorado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.tempo_servico — derivado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Conta.numero_conta — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Emprestimo.numero_emprestimo — identificador: gabarito=sim, avaliado=não
+  * Entidade omitida: Pagamento — sem correspondência (melhor similaridade 0.64)
+  * Entidade extra (possível alucinação): PagamentoEmprestimo
+  * Cardinalidade invertida: Cliente – Emprestimo (devedor) — gabarito: Cliente=1..N, Emprestimo=0..N; avaliado: Cliente=0..N, Emprestimo=1..N
+  * Relacionamento omitido: Emprestimo – Pagamento (pagamento_emprestimo) — entidade(s) do relacionamento sem correspondência
+  * Cardinalidade invertida: Cliente – Conta (depositante) — gabarito: Cliente=1..N, Conta=0..N; avaliado: Cliente=0..N, Conta=1..N
+  * Cardinalidade invertida: Empregado – Cliente (agente_cliente) — gabarito: Empregado=0..1, Cliente=0..N; avaliado: Empregado=0..N, Cliente=0..1
+  * Cardinalidade invertida: Empregado – Empregado (trabalha_para) — gabarito: Empregado=0..1, Empregado=0..N; avaliado: Empregado=0..N, Empregado=0..1
+  * Relacionamento extra (possível alucinação): Emprestimo – PagamentoEmprestimo (possui)
+  Resumo: 4 omissão(ões), 7 erro(s) de tipo, 4 erro(s) de cardinalidade, 4 elemento(s) extra(s)
+
+Diferenças estruturais em relação ao gabarito
+  * Cliente.endereco foi declarado como atributo composto (endereco: rua, cidade) e pode representar os atributos simples esperados Cliente.rua_cliente, Cliente.cidade_cliente; isso é uma diferença de representação em relação ao gabarito, não uma penalidade adicional.
+
+--- cenario_01\gemini_c01_r07.puml ---
+Compila no PlantUML: NÃO
+  Some diagram description contains errors
+NOTA FINAL: 65.59% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 61 / 93
+
+Dicionário: versão 1.1 | SHA256 2b2de24bda29dba093393a1fd9de058dc1fd8a3e6ea00981b464c21fb9b8c8b6
+Entidades e atributos
+  [+] Agencia <- Agencia (sim. 1.00; nome normalizado) 11.00 / 12.00
+        tipo forte/fraca: ok
+        - nome_agencia <- nome <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - cidade_agencia <- cidade (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - fundos <- fundos (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Cliente <- Cliente (sim. 1.00; nome normalizado) 7.00 / 16.00
+        tipo forte/fraca: ok
+        - seguro_social <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_cliente <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - rua_cliente: NÃO ENCONTRADO
+        - cidade_cliente: NÃO ENCONTRADO
+  [+] Empregado <- Empregado (sim. 1.00; nome normalizado) 21.00 / 24.00
+        tipo forte/fraca: ok
+        - seguro_social_empregado <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_empregado <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - numero_telefone <- telefone (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome_dependente <- nomes_dependentes <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ERRO, composto=ok, derivado=ok] +3.00
+        - data_inicio <- data_contratacao (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - tempo_servico <- tempo_trabalho <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ERRO] +3.00
+  [+] Conta <- Conta (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_conta <- numero <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - saldo <- saldo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Emprestimo <- Emprestimo (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_emprestimo <- numero <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - total <- montante_emprestado (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [x] Pagamento: NÃO ENCONTRADA (0.00 / 13.00)
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 5/6 | Omitidos: 1 | Extras: 1
+  Lados corretos: 6/12 | Cobertura: 83.3% | Acerto de cardinalidades: 50.0%
+  [+] Agencia – Emprestimo (agencia_emprestimo) <- Agencia – Emprestimo (origina) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Agencia=1..1, Emprestimo=0..N | avaliado: Agencia=1..1, Emprestimo=0..N
+  [+] Cliente – Emprestimo (devedor) <- Cliente – Emprestimo (contrai) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Emprestimo=0..N | avaliado: Cliente=0..N, Emprestimo=1..N
+  [x] Emprestimo – Pagamento (pagamento_emprestimo): NÃO ENCONTRADO
+  [+] Cliente – Conta (depositante) <- Cliente – Conta (possui) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Conta=0..N | avaliado: Cliente=0..N, Conta=1..N
+  [+] Empregado – Cliente (agente_cliente) <- Empregado – Cliente (atende) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Empregado=0..1, Cliente=0..N | avaliado: Empregado=0..1, Cliente=0..N
+  [+] Empregado – Empregado (trabalha_para) <- Empregado – Empregado (supervisiona) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Empregado=0..1, Empregado=0..N | avaliado: Empregado=0..1, Empregado=0..N
+
+Falhas identificadas
+  * Tipo de atributo incorreto: Agencia.nome_agencia — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Cliente.seguro_social — identificador: gabarito=sim, avaliado=não
+  * Atributo omitido: Cliente.rua_cliente
+  * Atributo omitido: Cliente.cidade_cliente
+  * Atributo extra (possível alucinação): Cliente.endereco
+  * Tipo de atributo incorreto: Empregado.seguro_social_empregado — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.nome_dependente — multivalorado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.tempo_servico — derivado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Conta.numero_conta — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Emprestimo.numero_emprestimo — identificador: gabarito=sim, avaliado=não
+  * Entidade omitida: Pagamento — sem correspondência (melhor similaridade 0.64)
+  * Entidade extra (possível alucinação): PagamentoEmprestimo
+  * Cardinalidade invertida: Cliente – Emprestimo (devedor) — gabarito: Cliente=1..N, Emprestimo=0..N; avaliado: Cliente=0..N, Emprestimo=1..N
+  * Relacionamento omitido: Emprestimo – Pagamento (pagamento_emprestimo) — entidade(s) do relacionamento sem correspondência
+  * Cardinalidade invertida: Cliente – Conta (depositante) — gabarito: Cliente=1..N, Conta=0..N; avaliado: Cliente=0..N, Conta=1..N
+  * Relacionamento extra (possível alucinação): Emprestimo – PagamentoEmprestimo (possui)
+  Resumo: 4 omissão(ões), 7 erro(s) de tipo, 2 erro(s) de cardinalidade, 3 elemento(s) extra(s)
+
+Diferenças estruturais em relação ao gabarito
+  * Cliente.endereco foi declarado como atributo composto (endereco: rua, cidade) e pode representar os atributos simples esperados Cliente.rua_cliente, Cliente.cidade_cliente; isso é uma diferença de representação em relação ao gabarito, não uma penalidade adicional.
+
+--- cenario_01\gemini_c01_r08.puml ---
+Compila no PlantUML: NÃO
+  Some diagram description contains errors
+NOTA FINAL: 79.57% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 74 / 93
+
+Dicionário: versão 1.1 | SHA256 2b2de24bda29dba093393a1fd9de058dc1fd8a3e6ea00981b464c21fb9b8c8b6
+Entidades e atributos
+  [+] Agencia <- Agencia (sim. 1.00; nome normalizado) 11.00 / 12.00
+        tipo forte/fraca: ok
+        - nome_agencia <- nome <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - cidade_agencia <- cidade (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - fundos <- fundos (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Cliente <- Cliente (sim. 1.00; nome normalizado) 7.00 / 16.00
+        tipo forte/fraca: ok
+        - seguro_social <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_cliente <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - rua_cliente: NÃO ENCONTRADO
+        - cidade_cliente: NÃO ENCONTRADO
+  [+] Empregado <- Empregado (sim. 1.00; nome normalizado) 21.00 / 24.00
+        tipo forte/fraca: ok
+        - seguro_social_empregado <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_empregado <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - numero_telefone <- telefone (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome_dependente <- nomes_dependentes <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ERRO, composto=ok, derivado=ok] +3.00
+        - data_inicio <- data_contratacao (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - tempo_servico <- tempo_trabalho <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ERRO] +3.00
+  [+] Conta <- Conta (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_conta <- numero_conta <> (sim. 1.00; nome normalizado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - saldo <- saldo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Emprestimo <- Emprestimo (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_emprestimo <- numero_emprestimo <> (sim. 1.00; nome normalizado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - total <- montante_emprestado (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Pagamento <- Pagamento (sim. 1.00; nome normalizado) 12.00 / 13.00
+        tipo forte/fraca: ERRO
+        - numero_pagamento <- numero_parcela <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - data_pagamento <- data (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - total_pagamento <- montante (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 6/6 | Omitidos: 0 | Extras: 0
+  Lados corretos: 7/12 | Cobertura: 100.0% | Acerto de cardinalidades: 58.3%
+  [+] Agencia – Emprestimo (agencia_emprestimo) <- Agencia – Emprestimo (origina) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Agencia=1..1, Emprestimo=0..N | avaliado: Agencia=1..1, Emprestimo=0..N
+  [+] Cliente – Emprestimo (devedor) <- Cliente – Emprestimo (contrai) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Emprestimo=0..N | avaliado: Cliente=0..N, Emprestimo=1..N
+  [+] Emprestimo – Pagamento (pagamento_emprestimo) <- Emprestimo – Pagamento (possui_pagamento) lados corretos: 1/2 | pontos: 1/2
+        gabarito: Emprestimo=1..1, Pagamento=0..N | avaliado: Emprestimo=1..1, Pagamento=1..N
+  [+] Cliente – Conta (depositante) <- Cliente – Conta (possui) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Conta=0..N | avaliado: Cliente=0..N, Conta=1..N
+  [+] Empregado – Cliente (agente_cliente) <- Empregado – Cliente (atende) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Empregado=0..1, Cliente=0..N | avaliado: Empregado=0..1, Cliente=0..N
+  [+] Empregado – Empregado (trabalha_para) <- Empregado – Empregado (supervisiona) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Empregado=0..1, Empregado=0..N | avaliado: Empregado=0..1, Empregado=0..N
+
+Falhas identificadas
+  * Tipo de atributo incorreto: Agencia.nome_agencia — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Cliente.seguro_social — identificador: gabarito=sim, avaliado=não
+  * Atributo omitido: Cliente.rua_cliente
+  * Atributo omitido: Cliente.cidade_cliente
+  * Atributo extra (possível alucinação): Cliente.endereco
+  * Tipo de atributo incorreto: Empregado.seguro_social_empregado — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.nome_dependente — multivalorado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.tempo_servico — derivado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Conta.numero_conta — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Emprestimo.numero_emprestimo — identificador: gabarito=sim, avaliado=não
+  * Tipo de entidade incorreto: Pagamento — gabarito: fraca; avaliado: forte
+  * Cardinalidade invertida: Cliente – Emprestimo (devedor) — gabarito: Cliente=1..N, Emprestimo=0..N; avaliado: Cliente=0..N, Emprestimo=1..N
+  * Cardinalidade incorreta: Emprestimo – Pagamento (pagamento_emprestimo) — gabarito: Emprestimo=1..1, Pagamento=0..N; avaliado: Emprestimo=1..1, Pagamento=1..N
+  * Cardinalidade invertida: Cliente – Conta (depositante) — gabarito: Cliente=1..N, Conta=0..N; avaliado: Cliente=0..N, Conta=1..N
+  Resumo: 2 omissão(ões), 8 erro(s) de tipo, 3 erro(s) de cardinalidade, 1 elemento(s) extra(s)
+
+Diferenças estruturais em relação ao gabarito
+  * Cliente.endereco foi declarado como atributo composto (endereco: rua, cidade) e pode representar os atributos simples esperados Cliente.rua_cliente, Cliente.cidade_cliente; isso é uma diferença de representação em relação ao gabarito, não uma penalidade adicional.
+
+--- cenario_01\gemini_c01_r09.puml ---
+Compila no PlantUML: NÃO
+  Some diagram description contains errors
+NOTA FINAL: 63.44% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 59 / 93
+
+Dicionário: versão 1.1 | SHA256 2b2de24bda29dba093393a1fd9de058dc1fd8a3e6ea00981b464c21fb9b8c8b6
+Entidades e atributos
+  [+] Agencia <- Agencia (sim. 1.00; nome normalizado) 11.00 / 12.00
+        tipo forte/fraca: ok
+        - nome_agencia <- nome <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - cidade_agencia <- cidade (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - fundos <- fundos (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Cliente <- Cliente (sim. 1.00; nome normalizado) 7.00 / 16.00
+        tipo forte/fraca: ok
+        - seguro_social <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_cliente <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - rua_cliente: NÃO ENCONTRADO
+        - cidade_cliente: NÃO ENCONTRADO
+  [+] Empregado <- Empregado (sim. 1.00; nome normalizado) 21.00 / 24.00
+        tipo forte/fraca: ok
+        - seguro_social_empregado <- numero_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_empregado <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - numero_telefone <- numero_telefone (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome_dependente <- nomes_dependentes <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ERRO, composto=ok, derivado=ok] +3.00
+        - data_inicio <- data_contratacao (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - tempo_servico <- tempo_trabalho <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ERRO] +3.00
+  [+] Conta <- Conta (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_conta <- numero <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - saldo <- saldo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Emprestimo <- Emprestimo (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_emprestimo <- numero <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - total <- montante_emprestado (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [x] Pagamento: NÃO ENCONTRADA (0.00 / 13.00)
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 5/6 | Omitidos: 1 | Extras: 2
+  Lados corretos: 4/12 | Cobertura: 83.3% | Acerto de cardinalidades: 33.3%
+  [+] Agencia – Emprestimo (agencia_emprestimo) <- Agencia – Emprestimo (origina) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Agencia=1..1, Emprestimo=0..N | avaliado: Agencia=1..1, Emprestimo=0..N
+  [+] Cliente – Emprestimo (devedor) <- Cliente – Emprestimo (contrai) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Emprestimo=0..N | avaliado: Cliente=0..N, Emprestimo=1..N
+  [x] Emprestimo – Pagamento (pagamento_emprestimo): NÃO ENCONTRADO
+  [+] Cliente – Conta (depositante) <- Cliente – Conta (possui) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Conta=0..N | avaliado: Cliente=0..N, Conta=1..N
+  [+] Empregado – Cliente (agente_cliente) <- Empregado – Cliente (atende) lados corretos: 1/2 | pontos: 1/2
+        gabarito: Empregado=0..1, Cliente=0..N | avaliado: Empregado=1..1, Cliente=0..N
+  [+] Empregado – Empregado (trabalha_para) <- Empregado – Empregado (supervisiona) lados corretos: 1/2 | pontos: 1/2
+        gabarito: Empregado=0..1, Empregado=0..N | avaliado: Empregado=1..1, Empregado=0..N
+
+Falhas identificadas
+  * Tipo de atributo incorreto: Agencia.nome_agencia — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Cliente.seguro_social — identificador: gabarito=sim, avaliado=não
+  * Atributo omitido: Cliente.rua_cliente
+  * Atributo omitido: Cliente.cidade_cliente
+  * Atributo extra (possível alucinação): Cliente.endereco
+  * Atributo extra (possível alucinação): Cliente.telefone
+  * Tipo de atributo incorreto: Empregado.seguro_social_empregado — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.nome_dependente — multivalorado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.tempo_servico — derivado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Conta.numero_conta — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Emprestimo.numero_emprestimo — identificador: gabarito=sim, avaliado=não
+  * Entidade omitida: Pagamento — sem correspondência (melhor similaridade 0.64)
+  * Entidade extra (possível alucinação): PagamentoEmprestimo
+  * Cardinalidade invertida: Cliente – Emprestimo (devedor) — gabarito: Cliente=1..N, Emprestimo=0..N; avaliado: Cliente=0..N, Emprestimo=1..N
+  * Relacionamento omitido: Emprestimo – Pagamento (pagamento_emprestimo) — entidade(s) do relacionamento sem correspondência
+  * Cardinalidade invertida: Cliente – Conta (depositante) — gabarito: Cliente=1..N, Conta=0..N; avaliado: Cliente=0..N, Conta=1..N
+  * Cardinalidade incorreta: Empregado – Cliente (agente_cliente) — gabarito: Empregado=0..1, Cliente=0..N; avaliado: Empregado=1..1, Cliente=0..N
+  * Cardinalidade incorreta: Empregado – Empregado (trabalha_para) — gabarito: Empregado=0..1, Empregado=0..N; avaliado: Empregado=1..1, Empregado=0..N
+  * Relacionamento extra (possível alucinação): Agencia – Conta (mantem)
+  * Relacionamento extra (possível alucinação): Emprestimo – PagamentoEmprestimo (possui)
+  Resumo: 4 omissão(ões), 7 erro(s) de tipo, 4 erro(s) de cardinalidade, 5 elemento(s) extra(s)
+
+Diferenças estruturais em relação ao gabarito
+  * Cliente.endereco foi declarado como atributo composto (endereco: rua, cidade) e pode representar os atributos simples esperados Cliente.rua_cliente, Cliente.cidade_cliente; isso é uma diferença de representação em relação ao gabarito, não uma penalidade adicional.
+
+--- cenario_01\gemini_c01_r10.puml ---
+Compila no PlantUML: NÃO
+  Some diagram description contains errors
+NOTA FINAL: 78.49% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 73 / 93
+
+Dicionário: versão 1.1 | SHA256 2b2de24bda29dba093393a1fd9de058dc1fd8a3e6ea00981b464c21fb9b8c8b6
+Entidades e atributos
+  [+] Agencia <- Agência (sim. 1.00; nome normalizado) 11.00 / 12.00
+        tipo forte/fraca: ok
+        - nome_agencia <- nome <> (sim. 1.00; contexto da entidade) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - cidade_agencia <- cidade (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - fundos <- fundos (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Cliente <- Cliente (sim. 1.00; nome normalizado) 7.00 / 16.00
+        tipo forte/fraca: ok
+        - seguro_social <- número_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_cliente <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - rua_cliente: NÃO ENCONTRADO
+        - cidade_cliente: NÃO ENCONTRADO
+  [+] Empregado <- Empregado (sim. 1.00; nome normalizado) 21.00 / 24.00
+        tipo forte/fraca: ok
+        - seguro_social_empregado <- número_seguro_social <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome_empregado <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - numero_telefone <- número_telefone (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome_dependente <- nomes_dependentes <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ERRO, composto=ok, derivado=ok] +3.00
+        - data_inicio <- data_contratação (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - tempo_servico <- tempo_trabalho <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ERRO] +3.00
+  [+] Conta <- Conta (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_conta <- número_conta <> (sim. 1.00; nome normalizado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - saldo <- saldo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Emprestimo <- Empréstimo (sim. 1.00; nome normalizado) 7.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_emprestimo <- número_empréstimo <> (sim. 1.00; nome normalizado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - total <- montante_emprestado (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Pagamento <- Pagamento (sim. 1.00; nome normalizado) 12.00 / 13.00
+        tipo forte/fraca: ERRO
+        - numero_pagamento <- número_parcela <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - data_pagamento <- data (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - total_pagamento <- montante (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 6/6 | Omitidos: 0 | Extras: 0
+  Lados corretos: 7/12 | Cobertura: 100.0% | Acerto de cardinalidades: 58.3%
+  [+] Agencia – Emprestimo (agencia_emprestimo) <- Agência – Empréstimo (origina) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Agencia=1..1, Emprestimo=0..N | avaliado: Agencia=1..1, Emprestimo=0..N
+  [+] Cliente – Emprestimo (devedor) <- Cliente – Empréstimo (contrai) lados corretos: 1/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Emprestimo=0..N | avaliado: Cliente=0..N, Emprestimo=0..N
+  [+] Emprestimo – Pagamento (pagamento_emprestimo) <- Empréstimo – Pagamento (possui) lados corretos: 1/2 | pontos: 1/2
+        gabarito: Emprestimo=1..1, Pagamento=0..N | avaliado: Emprestimo=1..1, Pagamento=1..N
+  [+] Cliente – Conta (depositante) <- Cliente – Conta (possui) lados corretos: 1/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Conta=0..N | avaliado: Cliente=0..N, Conta=0..N
+  [+] Empregado – Cliente (agente_cliente) <- Cliente – Empregado (atende) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Empregado=0..1, Cliente=0..N | avaliado: Empregado=0..N, Cliente=0..1
+  [+] Empregado – Empregado (trabalha_para) <- Empregado – Empregado (supervisiona) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Empregado=0..1, Empregado=0..N | avaliado: Empregado=0..1, Empregado=0..N
+
+Falhas identificadas
+  * Tipo de atributo incorreto: Agencia.nome_agencia — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Cliente.seguro_social — identificador: gabarito=sim, avaliado=não
+  * Atributo omitido: Cliente.rua_cliente
+  * Atributo omitido: Cliente.cidade_cliente
+  * Atributo extra (possível alucinação): Cliente.endereço
+  * Tipo de atributo incorreto: Empregado.seguro_social_empregado — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.nome_dependente — multivalorado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Empregado.tempo_servico — derivado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Conta.numero_conta — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Emprestimo.numero_emprestimo — identificador: gabarito=sim, avaliado=não
+  * Tipo de entidade incorreto: Pagamento — gabarito: fraca; avaliado: forte
+  * Cardinalidade incorreta: Cliente – Emprestimo (devedor) — gabarito: Cliente=1..N, Emprestimo=0..N; avaliado: Cliente=0..N, Emprestimo=0..N
+  * Cardinalidade incorreta: Emprestimo – Pagamento (pagamento_emprestimo) — gabarito: Emprestimo=1..1, Pagamento=0..N; avaliado: Emprestimo=1..1, Pagamento=1..N
+  * Cardinalidade incorreta: Cliente – Conta (depositante) — gabarito: Cliente=1..N, Conta=0..N; avaliado: Cliente=0..N, Conta=0..N
+  * Cardinalidade invertida: Empregado – Cliente (agente_cliente) — gabarito: Empregado=0..1, Cliente=0..N; avaliado: Empregado=0..N, Cliente=0..1
+  Resumo: 2 omissão(ões), 8 erro(s) de tipo, 4 erro(s) de cardinalidade, 1 elemento(s) extra(s)
+
+Diferenças estruturais em relação ao gabarito
+  * Cliente.endereço foi declarado como atributo composto (endereço: rua, cidade) e pode representar os atributos simples esperados Cliente.rua_cliente, Cliente.cidade_cliente; isso é uma diferença de representação em relação ao gabarito, não uma penalidade adicional.

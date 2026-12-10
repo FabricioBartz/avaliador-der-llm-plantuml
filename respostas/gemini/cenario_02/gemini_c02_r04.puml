@@ -1,0 +1,27 @@
+@startuml
+entity Professor {
+código <>
+nome
+endereço
+}
+
+note right of Professor
+endereço: rua, cidade, CEP
+end note
+
+entity ProjetoDePesquisa {
+código <>
+título
+duração
+áreas de pesquisa <>
+}
+
+entity Estudante {
+código <>
+nome
+e-mails <>
+}
+
+Professor }o--|| ProjetoDePesquisa : orienta
+Estudante }o--o{ ProjetoDePesquisa : trabalha_em
+@enduml

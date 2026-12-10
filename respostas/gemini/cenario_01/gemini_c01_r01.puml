@@ -1,0 +1,53 @@
+@startuml
+hide circle
+skinparam linetype ortho
+
+entity Agencia {
+nome <>
+cidade
+fundos
+}
+
+entity Cliente {
+numero_seguro_social <>
+nome
+endereco
+}
+
+note right of Cliente
+endereco: rua, cidade
+end note
+
+entity Empregado {
+numero_seguro_social <>
+nome
+telefone
+data_contratacao
+nomes_dependentes <>
+tempo_trabalho <>
+}
+
+entity Conta {
+numero <>
+saldo
+}
+
+entity Emprestimo {
+numero <>
+montante_emprestado
+}
+
+entity Pagamento <> {
+numero_parcela <>
+data
+montante
+}
+
+Empregado "gerente" |o--o{ "empregado" Empregado : supervisiona
+Empregado "bancario_responsavel" |o--o{ "cliente" Cliente : atende
+Cliente }o--|{ Conta : possui
+Emprestimo }|--|| Agencia : origina_em
+Cliente }o--|{ Emprestimo : contrai
+Emprestimo ||..o{ Pagamento : possui
+
+@enduml

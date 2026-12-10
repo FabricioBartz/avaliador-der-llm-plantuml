@@ -1,0 +1,53 @@
+@startuml
+
+entity Agencia {
+    nome <<PK>>
+    cidade
+    fundos
+}
+
+entity Cliente {
+    numero_seguro_social <<PK>>
+    nome
+    rua
+    cidade
+}
+
+entity Empregado {
+    numero_seguro_social <<PK>>
+    nome
+    telefone
+    data_contratacao
+    tempo_de_trabalho <<derivado>>
+    nome_dependente <<multivalorado>>
+}
+
+entity Conta {
+    numero <<PK>>
+    saldo
+}
+
+entity Emprestimo {
+    numero <<PK>>
+    montante
+}
+
+entity Pagamento <<weak>> {
+    numero_parcela <<parcial>>
+    data
+    montante
+}
+
+Agencia }o--|| Emprestimo : origina
+
+Cliente }o--|{ Conta : possui
+
+Cliente }o--|{ Emprestimo : deve
+
+Cliente |o--o{ Empregado : recebe_atendimento
+
+Emprestimo }o..|| Pagamento : possui_pagamentos
+
+Empregado "gerente" }o--o| "empregado" Empregado : supervisiona
+
+@enduml

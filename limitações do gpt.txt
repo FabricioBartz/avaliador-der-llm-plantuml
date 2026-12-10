@@ -1,0 +1,68 @@
+RELATÓRIO SOBRE A IDENTIFICAÇÃO DO MODELO DE INTELIGÊNCIA ARTIFICIAL UTILIZADO
+
+Data da consulta: 09 de dezembro de 2026
+Ferramenta: ChatGPT
+Desenvolvedora: OpenAI
+Endereço eletrônico: https://chatgpt.com/
+
+1. Apresentação
+
+Este documento tem como objetivo registrar as informações referentes à identificação da versão do modelo de inteligência artificial utilizado durante uma interação com o ChatGPT, desenvolvido pela OpenAI.
+
+A consulta teve como finalidade identificar não apenas o nome da ferramenta, mas também a versão específica do modelo responsável pela geração das respostas, considerando a necessidade de apresentar informações corretas em um trabalho acadêmico.
+
+2. Identificação inicial do modelo
+
+Inicialmente, ao ser questionado sobre sua versão, o assistente informou que era o GPT-6, da OpenAI.
+
+Entretanto, essa identificação foi posteriormente relativizada, pois o assistente esclareceu que não possuía acesso confiável ao identificador técnico interno da variante responsável pelas respostas daquela sessão.
+
+Assim, a identificação genérica como GPT-6 não deve ser considerada uma confirmação técnica da versão efetivamente utilizada.
+
+3. Versões mencionadas durante a consulta
+
+Durante a conversa, foram mencionadas diferentes versões e denominações de modelos:
+
+GPT-6: versão inicialmente declarada pelo assistente, sem confirmação técnica da variante em execução.
+GPT-6.2 Astra: mencionada como uma possível variante voltada ao raciocínio avançado e à programação.
+GPT-6.2 Sol: mencionada como uma possível variante de uso geral.
+GPT-6.1 Terra: mencionada como uma possível variante voltada a tarefas visuais e escrita.
+GPT-6 Luna: mencionada como uma possível variante otimizada para tarefas mais simples.
+GPT-5.6 Luna: posteriormente apresentada pelo assistente como modelo padrão do plano gratuito (Free).
+
+Importante: essas denominações foram mencionadas nas respostas anteriores do assistente, mas não foram verificadas de maneira independente nesta interação. Portanto, não devem ser tratadas como uma lista oficial de modelos disponíveis ou como confirmação do modelo utilizado nesta sessão.
+
+4. Diferença entre ChatGPT e GPT
+
+É importante distinguir os seguintes conceitos:
+
+ChatGPT: nome do serviço de inteligência artificial disponibilizado pela OpenAI.
+GPT: família de modelos de inteligência artificial desenvolvidos pela OpenAI.
+Variante do modelo: identificação específica de uma versão ou configuração de um modelo.
+Plano de assinatura: modalidade de acesso à plataforma, como Free, Go, Plus e Pro.
+
+O plano de assinatura pode influenciar os modelos disponibilizados ao usuário, mas não permite, por si só, identificar com certeza qual modelo gerou uma resposta específica.
+
+5. Limitação na confirmação da versão
+
+O assistente informou que não possui acesso direto e confiável ao identificador técnico interno do modelo que está executando a conversa.
+
+Consequentemente, não foi possível confirmar se as respostas foram produzidas por uma variante específica do GPT-5, GPT-6 ou outra configuração disponibilizada pela plataforma.
+
+Também não foi possível confirmar, com base apenas nesta conversa, a afirmação de que o plano gratuito utiliza especificamente o GPT-5.6 Luna.
+
+Essa limitação deve ser considerada ao registrar a ferramenta em trabalhos acadêmicos.
+
+6. Conclusão
+
+Após os questionamentos realizados, conclui-se que a ferramenta utilizada foi o ChatGPT, desenvolvido pela OpenAI, mas que a identificação técnica exata do modelo responsável pelas respostas não pôde ser confirmada.
+
+As versões GPT-6, GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna e GPT-5.6 Luna foram mencionadas durante a interação, porém não devem ser registradas como versões efetivamente utilizadas sem comprovação oficial.
+
+Para garantir a precisão e a transparência acadêmica, recomenda-se identificar a ferramenta como ChatGPT, da OpenAI, e registrar a data de utilização, acrescentando a versão específica somente quando houver confirmação na interface ou em documentação oficial.
+
+7. Referência bibliográfica sugerida
+
+OPENAI. ChatGPT. Ferramenta de inteligência artificial generativa. OpenAI, 2026. Disponível em: https://chatgpt.com/. Acesso em: 9 dez. 2026.
+
+Nota de transparência: este relatório documenta as declarações feitas durante a interação e suas limitações de confirmação. As denominações de modelos mencionadas não constituem comprovação de sua existência, disponibilidade ou utilização nesta sessão.

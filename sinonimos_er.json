@@ -1,0 +1,280 @@
+{
+  "versao": "1.1",
+  "descricao": "Equivalências explícitas dos cenários bancário (Silberschatz) e de projetos de pesquisa (cenário 10, adaptado de Ramachandran et al.)",
+  "entidades": {
+    "Agencia": {
+      "sinonimos": [
+        "agência bancária",
+        "agências",
+        "unidade bancária",
+        "filial bancária"
+      ],
+      "atributos": {
+        "nome_agencia": [
+          "nome",
+          "nome da agência",
+          "denominação",
+          "denominação da agência"
+        ],
+        "cidade_agencia": [
+          "cidade",
+          "município",
+          "cidade da agência",
+          "município da agência"
+        ],
+        "fundos": [
+          "fundos da agência",
+          "recursos financeiros",
+          "recursos da agência"
+        ]
+      }
+    },
+    "Cliente": {
+      "sinonimos": [
+        "clientes",
+        "cliente bancário",
+        "cliente do banco"
+      ],
+      "atributos": {
+        "seguro_social": [
+          "número do seguro social",
+          "número de seguro social",
+          "nss"
+        ],
+        "nome_cliente": [
+          "nome",
+          "nome completo",
+          "nome do cliente"
+        ],
+        "rua_cliente": [
+          "rua",
+          "logradouro",
+          "nome da rua"
+        ],
+        "cidade_cliente": [
+          "cidade",
+          "município",
+          "cidade do cliente"
+        ]
+      }
+    },
+    "Empregado": {
+      "sinonimos": [
+        "empregados",
+        "funcionário",
+        "funcionário do banco",
+        "bancário"
+      ],
+      "atributos": {
+        "seguro_social_empregado": [
+          "seguro social",
+          "número do seguro social",
+          "nss"
+        ],
+        "nome_empregado": [
+          "nome",
+          "nome completo",
+          "nome do funcionário"
+        ],
+        "numero_telefone": [
+          "telefone",
+          "número de telefone",
+          "telefone de contato"
+        ],
+        "nome_dependente": [
+          "nomes dos dependentes",
+          "nome dos dependentes",
+          "nome do dependente",
+          "dependente",
+          "dependentes"
+        ],
+        "data_inicio": [
+          "data de contratação",
+          "data de admissão",
+          "início do vínculo",
+          "data de ingresso"
+        ],
+        "tempo_servico": [
+          "tempo de trabalho",
+          "tempo de serviço",
+          "tempo de vínculo",
+          "tempo na empresa"
+        ]
+      }
+    },
+    "Conta": {
+      "sinonimos": [
+        "contas",
+        "conta bancária"
+      ],
+      "atributos": {
+        "numero_conta": [
+          "número",
+          "número da conta",
+          "num conta"
+        ],
+        "saldo": [
+          "saldo da conta",
+          "saldo em conta"
+        ]
+      }
+    },
+    "Emprestimo": {
+      "sinonimos": [
+        "empréstimos",
+        "empréstimo bancário",
+        "contrato de empréstimo"
+      ],
+      "atributos": {
+        "numero_emprestimo": [
+          "número",
+          "número do empréstimo",
+          "num empréstimo"
+        ],
+        "total": [
+          "montante",
+          "montante emprestado",
+          "valor emprestado",
+          "valor do empréstimo"
+        ]
+      }
+    },
+    "Pagamento": {
+      "sinonimos": [
+        "pagamentos",
+        "pagamento de parcela",
+        "pagamento de empréstimo"
+      ],
+      "atributos": {
+        "numero_pagamento": [
+          "número da parcela",
+          "número",
+          "número do pagamento",
+          "num parcela"
+        ],
+        "data_pagamento": [
+          "data",
+          "data do pagamento",
+          "data de pagamento"
+        ],
+        "total_pagamento": [
+          "montante",
+          "valor pago",
+          "valor do pagamento",
+          "montante pago"
+        ]
+      }
+    },
+    "Professor": {
+      "sinonimos": [
+        "professores",
+        "docente",
+        "docentes",
+        "professor orientador",
+        "orientador"
+      ],
+      "atributos": {
+        "id_professor": [
+          "id",
+          "código",
+          "código do professor",
+          "matrícula",
+          "matrícula do professor",
+          "identificador",
+          "identificador do professor"
+        ],
+        "nome": [
+          "nome completo",
+          "nome do professor",
+          "nome do docente"
+        ],
+        "endereco": [
+          "endereço do professor",
+          "endereço completo",
+          "endereço residencial",
+          "morada",
+          "residência"
+        ]
+      }
+    },
+    "Projeto": {
+      "sinonimos": [
+        "projetos",
+        "projeto de pesquisa",
+        "projetos de pesquisa",
+        "projetopesquisa",
+        "projetodePesquisa",
+        "projetosdePesquisa"
+      ],
+      "atributos": {
+        "id_projeto": [
+          "id",
+          "código",
+          "código do projeto",
+          "identificador",
+          "identificador do projeto"
+        ],
+        "titulo": [
+          "título",
+          "título do projeto",
+          "nome do projeto",
+          "nome"
+        ],
+        "duracao": [
+          "duração do projeto",
+          "tempo de duração",
+          "prazo",
+          "prazo de execução",
+          "período"
+        ],
+        "areas_pesquisa": [
+          "área de pesquisa",
+          "áreas de pesquisa",
+          "área de foco",
+          "áreas de foco",
+          "linha de pesquisa",
+          "linhas de pesquisa",
+          "área",
+          "áreas"
+        ]
+      }
+    },
+    "Estudante": {
+      "sinonimos": [
+        "estudantes",
+        "aluno",
+        "alunos",
+        "discente",
+        "discentes"
+      ],
+      "atributos": {
+        "id_estudante": [
+          "id",
+          "código",
+          "código do estudante",
+          "matrícula",
+          "matrícula do estudante",
+          "registro acadêmico",
+          "ra",
+          "identificador",
+          "identificador do estudante"
+        ],
+        "nome": [
+          "nome completo",
+          "nome do estudante",
+          "nome do aluno"
+        ],
+        "emails": [
+          "email",
+          "e-mail",
+          "e-mails",
+          "e_mail",
+          "e_mails",
+          "endereço de e-mail",
+          "endereços de e-mail",
+          "correio eletrônico"
+        ]
+      }
+    }
+  }
+}

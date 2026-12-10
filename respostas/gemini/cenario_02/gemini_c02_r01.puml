@@ -1,0 +1,30 @@
+@startuml
+hide circle
+skinparam linetype ortho
+
+entity Professor {
+codigo <>
+nome
+endereco
+}
+
+note right of Professor
+endereco: rua, cidade, CEP
+end note
+
+entity ProjetoPesquisa {
+codigo <>
+titulo
+duracao
+area_pesquisa <>
+}
+
+entity Estudante {
+codigo <>
+nome
+email <>
+}
+
+Professor }o--|| ProjetoPesquisa : orienta
+Estudante }o--o{ ProjetoPesquisa : trabalha_em
+@enduml

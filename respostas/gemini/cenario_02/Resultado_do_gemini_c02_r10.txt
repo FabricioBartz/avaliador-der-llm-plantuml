@@ -1,0 +1,43 @@
+﻿Arquivo avaliado: cenario_02\gemini_c02_r10.puml
+Gabarito: gabarito_02.puml
+Limiar de similaridade: 0.85
+------------------------------------------------------------
+Compila no PlantUML: sim
+NOTA FINAL: 86.36% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 38 / 44
+
+Dicionário: versão 1.1 | SHA256 72a0a26b3e11ec00faa2ba637c4f9356c61f19a3bfa6b3d41af5569cbac122bf
+Entidades e atributos
+  [+] Professor <- Professor (sim. 1.00; nome normalizado) 11.00 / 12.00
+        tipo forte/fraca: ok
+        - id_professor <- código <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - endereco <- endereço (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Projeto <- Projeto (sim. 1.00; nome normalizado) 14.00 / 16.00
+        tipo forte/fraca: ok
+        - id_projeto <- código <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - titulo <- título (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - duracao <- duração (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - areas_pesquisa <- área_de_pesquisa <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ERRO, composto=ok, derivado=ok] +3.00
+  [+] Estudante <- Estudante (sim. 1.00; nome normalizado) 10.00 / 12.00
+        tipo forte/fraca: ok
+        - id_estudante <- código <> (sim. 1.00; sinônimo cadastrado) [identificador=ERRO, multivalorado=ok, composto=ok, derivado=ok] +3.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - emails <- email <> (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ERRO, composto=ok, derivado=ok] +3.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 2/2 | Omitidos: 0 | Extras: 0
+  Lados corretos: 2/4 | Cobertura: 100.0% | Acerto de cardinalidades: 50.0%
+  [+] Professor – Projeto (orienta) <- Professor – Projeto (orienta) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Professor=1..1, Projeto=0..N | avaliado: Professor=0..N, Projeto=1..1
+  [+] Estudante – Projeto (trabalha_em) <- Estudante – Projeto (trabalha_em) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Estudante=0..N, Projeto=0..N | avaliado: Estudante=0..N, Projeto=0..N
+
+Falhas identificadas
+  * Tipo de atributo incorreto: Professor.id_professor — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Projeto.id_projeto — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Projeto.areas_pesquisa — multivalorado: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Estudante.id_estudante — identificador: gabarito=sim, avaliado=não
+  * Tipo de atributo incorreto: Estudante.emails — multivalorado: gabarito=sim, avaliado=não
+  * Cardinalidade invertida: Professor – Projeto (orienta) — gabarito: Professor=1..1, Projeto=0..N; avaliado: Professor=0..N, Projeto=1..1
+  Resumo: 0 omissão(ões), 5 erro(s) de tipo, 1 erro(s) de cardinalidade, 0 elemento(s) extra(s)

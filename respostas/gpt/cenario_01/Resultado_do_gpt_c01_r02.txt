@@ -1,0 +1,67 @@
+﻿Arquivo avaliado: cenario_01\gpt_c01_r02.puml
+Gabarito: gabarito_01.puml
+Limiar de similaridade: 0.85
+------------------------------------------------------------
+Compila no PlantUML: sim
+NOTA FINAL: 93.55% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 87 / 93
+
+Dicionário: versão 1.1 | SHA256 2b2de24bda29dba093393a1fd9de058dc1fd8a3e6ea00981b464c21fb9b8c8b6
+Entidades e atributos
+  [+] Agencia <- Agencia (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - nome_agencia <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - cidade_agencia <- cidade (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - fundos <- fundos (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Cliente <- Cliente (sim. 1.00; nome normalizado) 16.00 / 16.00
+        tipo forte/fraca: ok
+        - seguro_social <- numero_seguro_social (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome_cliente <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - rua_cliente <- rua (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - cidade_cliente <- cidade (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Empregado <- Empregado (sim. 1.00; nome normalizado) 24.00 / 24.00
+        tipo forte/fraca: ok
+        - seguro_social_empregado <- numero_seguro_social (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome_empregado <- nome (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - numero_telefone <- telefone (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome_dependente <- nomes_dependentes (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - data_inicio <- data_contratacao (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - tempo_servico <- tempo_de_trabalho (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Conta <- Conta (sim. 1.00; nome normalizado) 8.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_conta <- numero (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - saldo <- saldo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Emprestimo <- Emprestimo (sim. 1.00; nome normalizado) 8.00 / 8.00
+        tipo forte/fraca: ok
+        - numero_emprestimo <- numero (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - total <- montante (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Pagamento <- Pagamento (sim. 1.00; nome normalizado) 13.00 / 13.00
+        tipo forte/fraca: ok
+        - numero_pagamento <- numero_parcela (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - data_pagamento <- data (sim. 1.00; contexto da entidade) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - total_pagamento <- montante (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 6/6 | Omitidos: 0 | Extras: 0
+  Lados corretos: 0/12 | Cobertura: 100.0% | Acerto de cardinalidades: 0.0%
+  [+] Agencia – Emprestimo (agencia_emprestimo) <- Agencia – Emprestimo (responsavel_por) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Agencia=1..1, Emprestimo=0..N | avaliado: Agencia=0..N, Emprestimo=1..1
+  [+] Cliente – Emprestimo (devedor) <- Cliente – Emprestimo (devedor_de) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Emprestimo=0..N | avaliado: Cliente=0..N, Emprestimo=1..N
+  [+] Emprestimo – Pagamento (pagamento_emprestimo) <- Emprestimo – Pagamento (possui) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Emprestimo=1..1, Pagamento=0..N | avaliado: Emprestimo=0..N, Pagamento=1..1
+  [+] Cliente – Conta (depositante) <- Cliente – Conta (possui) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Cliente=1..N, Conta=0..N | avaliado: Cliente=0..N, Conta=1..N
+  [+] Empregado – Cliente (agente_cliente) <- Empregado – Cliente (atende) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Empregado=0..1, Cliente=0..N | avaliado: Empregado=0..N, Cliente=0..1
+  [+] Empregado – Empregado (trabalha_para) <- Empregado – Empregado (supervisiona) lados corretos: 0/2 | pontos: 1/2
+        gabarito: Empregado=0..1, Empregado=0..N | avaliado: Empregado=0..N, Empregado=0..1
+
+Falhas identificadas
+  * Cardinalidade invertida: Agencia – Emprestimo (agencia_emprestimo) — gabarito: Agencia=1..1, Emprestimo=0..N; avaliado: Agencia=0..N, Emprestimo=1..1
+  * Cardinalidade invertida: Cliente – Emprestimo (devedor) — gabarito: Cliente=1..N, Emprestimo=0..N; avaliado: Cliente=0..N, Emprestimo=1..N
+  * Cardinalidade invertida: Emprestimo – Pagamento (pagamento_emprestimo) — gabarito: Emprestimo=1..1, Pagamento=0..N; avaliado: Emprestimo=0..N, Pagamento=1..1
+  * Cardinalidade invertida: Cliente – Conta (depositante) — gabarito: Cliente=1..N, Conta=0..N; avaliado: Cliente=0..N, Conta=1..N
+  * Cardinalidade invertida: Empregado – Cliente (agente_cliente) — gabarito: Empregado=0..1, Cliente=0..N; avaliado: Empregado=0..N, Cliente=0..1
+  * Cardinalidade invertida: Empregado – Empregado (trabalha_para) — gabarito: Empregado=0..1, Empregado=0..N; avaliado: Empregado=0..N, Empregado=0..1
+  Resumo: 0 omissão(ões), 0 erro(s) de tipo, 6 erro(s) de cardinalidade, 0 elemento(s) extra(s)

@@ -1,0 +1,34 @@
+﻿Arquivo avaliado: cenario_02\gpt_c02_r02.puml
+Gabarito: gabarito_02.puml
+Limiar de similaridade: 0.85
+------------------------------------------------------------
+Compila no PlantUML: sim
+NOTA FINAL: 100.00% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 44 / 44
+
+Dicionário: versão 1.1 | SHA256 72a0a26b3e11ec00faa2ba637c4f9356c61f19a3bfa6b3d41af5569cbac122bf
+Entidades e atributos
+  [+] Professor <- Professor (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_professor <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - endereco <- endereco (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Projeto <- Projeto (sim. 1.00; nome normalizado) 16.00 / 16.00
+        tipo forte/fraca: ok
+        - id_projeto <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - titulo <- titulo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - duracao <- duracao (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - areas_pesquisa <- area_pesquisa (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Estudante <- Estudante (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_estudante <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - emails <- email (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 2/2 | Omitidos: 0 | Extras: 0
+  Lados corretos: 4/4 | Cobertura: 100.0% | Acerto de cardinalidades: 100.0%
+  [+] Professor – Projeto (orienta) <- Professor – Projeto (orienta) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Professor=1..1, Projeto=0..N | avaliado: Professor=1..1, Projeto=0..N
+  [+] Estudante – Projeto (trabalha_em) <- Estudante – Projeto (trabalha_em) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Estudante=0..N, Projeto=0..N | avaliado: Estudante=0..N, Projeto=0..N

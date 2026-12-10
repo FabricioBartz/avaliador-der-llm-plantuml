@@ -1,0 +1,58 @@
+@startuml
+
+entity Agencia {
+
+nome <<PK>>
+cidade
+fundos
+}
+
+entity Cliente {
+
+numero_seguro_social <<PK>>
+nome
+endereco
+}
+
+note right of Cliente
+  endereco: rua, cidade
+end note
+
+entity Empregado {
+
+numero_seguro_social <<PK>>
+nome
+telefone
+data_contratacao
+nome_dependente <<multivalorado>>
+tempo_trabalho <<derivado>>
+}
+
+entity Conta {
+
+numero <<PK>>
+saldo
+}
+
+entity Emprestimo {
+
+numero <<PK>>
+montante
+}
+
+entity Pagamento <<weak>> {
+
+numero_parcela <<parcial>>
+data
+montante
+}
+
+Cliente "cliente" |o--o{ "conta" Conta : possui
+Cliente "devedor" }|--o{ "emprestimo" Emprestimo : contrai
+Conta "conta" }|--o{ "cliente" Cliente : pertence
+Agencia "agencia" ||--o{ "emprestimo" Emprestimo : origina
+Empregado "bancario" |o--o{ "cliente" Cliente : atende
+Emprestimo "emprestimo" ||..o{ "pagamento" Pagamento : recebe
+Empregado "gerente" |o--o{ "empregado" Empregado : supervisiona
+
+@enduml

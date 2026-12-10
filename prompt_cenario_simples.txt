@@ -1,0 +1,35 @@
+TAREFA
+
+Construa um diagrama entidade-relacionamento conceitual para o sistema de projetos de pesquisa descrito abaixo. Considere somente os requisitos fornecidos. Responda apenas com código PlantUML, começando por @startuml e terminando por @enduml.
+
+CONVENÇÕES DE REPRESENTAÇÃO
+
+Use blocos entity Nome { ... }, com um atributo por linha, e relacionamentos binários em notação pé-de-galinha. Use nomes em português que expressem os conceitos descritos. Não converta o modelo em tabelas relacionais e não acrescente chaves estrangeiras ou entidades associativas para substituir relacionamentos muitos-para-muitos.
+
+Marque identificadores completos com <<PK>>, atributos multivalorados com <<multivalorado>> e entidades fracas com <<weak>> na declaração da entidade. Um discriminador que só identifica uma ocorrência dentro de sua entidade proprietária deve receber <<parcial>>, sem <<PK>>. Use <<derivado>> para um atributo calculado. Caso haja atributo composto, declare o atributo no bloco da entidade e seus componentes em uma nota no formato "atributo: componente1, componente2", delimitada por "note right of NomeDaEntidade" e "end note".
+
+Expresse cardinalidades mínimas e máximas nos dois extremos de cada relacionamento. Escolha o símbolo conforme a posição do extremo na linha:
+
+Cardinalidade       | Extremo esquerdo | Extremo direito
+Exatamente um       | ||               | ||
+Zero ou um          | |o               | o|
+Zero ou muitos      | }o               | o{
+Um ou muitos        | }|               | |{
+
+Use -- para relacionamentos comuns e .. para o relacionamento identificador de uma entidade fraca. Forme cada conector unindo o símbolo esquerdo, -- ou .., e o símbolo direito, sem espaços entre essas partes. Não use o{ ou |{ como extremo esquerdo, nem }o ou }| como extremo direito. Inclua um nome após os dois-pontos de cada relacionamento.
+
+Quando houver rótulos de papel, use a estrutura: EntidadeA "papelA" CONECTOR "papelB" EntidadeB : nome_do_relacionamento. CONECTOR é apenas um marcador nesta instrução: substitua-o pelo conector completo escolhido. Mantenha os papéis fora do conector; não insira aspas, palavras ou espaços entre seus símbolos. O papel do extremo esquerdo deve aparecer imediatamente depois da primeira entidade. O papel do extremo direito deve aparecer imediatamente antes da segunda entidade. Nunca coloque o segundo papel depois da segunda entidade. Não use números de cardinalidade entre aspas: use os símbolos dos conectores.
+
+DESCRIÇÃO DO SISTEMA
+
+Um departamento universitário mantém informações sobre seus professores, projetos de pesquisa e estudantes envolvidos nesses projetos.
+
+Cada professor é identificado por um código. O departamento mantém o nome e o endereço de cada professor. O endereço é composto por rua, cidade e CEP.
+
+Cada projeto de pesquisa é identificado por um código. Para cada projeto, o departamento mantém o título e a duração. Um projeto pode ter várias áreas de pesquisa.
+
+Cada estudante é identificado por um código. O departamento mantém o nome de cada estudante. Um estudante pode ter vários e-mails.
+
+Um professor pode não orientar nenhum projeto ou orientar vários projetos. Cada projeto é orientado por exatamente um professor.
+
+Um estudante pode não trabalhar em nenhum projeto ou trabalhar em vários projetos. Um projeto pode ainda não ter estudantes ou ter vários estudantes.

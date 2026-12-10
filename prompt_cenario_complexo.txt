@@ -1,0 +1,47 @@
+TAREFA
+
+Construa um diagrama entidade-relacionamento conceitual para o sistema bancário descrito abaixo. Considere somente os requisitos fornecidos. Responda apenas com código PlantUML, começando por @startuml e terminando por @enduml.
+
+CONVENÇÕES DE REPRESENTAÇÃO
+
+Use blocos entity Nome { ... }, com um atributo por linha, e relacionamentos binários em notação pé-de-galinha. Use nomes em português que expressem os conceitos descritos. Não converta o modelo em tabelas relacionais e não acrescente chaves estrangeiras ou entidades associativas para substituir relacionamentos muitos-para-muitos.
+
+Marque identificadores completos com <<PK>>, atributos multivalorados com <<multivalorado>> e entidades fracas com <<weak>> na declaração da entidade. Um discriminador que só identifica uma ocorrência dentro de sua entidade proprietária deve receber <<parcial>>, sem <<PK>>. Use <<derivado>> para um atributo calculado. Caso haja atributo composto, declare o atributo no bloco da entidade e seus componentes em uma nota no formato "atributo: componente1, componente2", delimitada por "note right of NomeDaEntidade" e "end note".
+
+Expresse cardinalidades mínimas e máximas nos dois extremos de cada relacionamento. Escolha o símbolo conforme a posição do extremo na linha:
+
+Cardinalidade       | Extremo esquerdo | Extremo direito
+Exatamente um       | ||               | ||
+Zero ou um          | |o               | o|
+Zero ou muitos      | }o               | o{
+Um ou muitos        | }|               | |{
+
+Use -- para relacionamentos comuns e .. para o relacionamento identificador de uma entidade fraca. Forme cada conector unindo o símbolo esquerdo, -- ou .., e o símbolo direito, sem espaços entre essas partes. Não use o{ ou |{ como extremo esquerdo, nem }o ou }| como extremo direito. Inclua um nome após os dois-pontos de cada relacionamento.
+
+Quando houver rótulos de papel, use a estrutura: EntidadeA "papelA" CONECTOR "papelB" EntidadeB : nome_do_relacionamento. CONECTOR é apenas um marcador nesta instrução: substitua-o pelo conector completo escolhido. Mantenha os papéis fora do conector; não insira aspas, palavras ou espaços entre seus símbolos. O papel do extremo esquerdo deve aparecer imediatamente depois da primeira entidade. O papel do extremo direito deve aparecer imediatamente antes da segunda entidade. Nunca coloque o segundo papel depois da segunda entidade. Em uma relação recursiva de supervisão, escreva o extremo do gerente primeiro e o do subordinado depois; use os papéis "gerente" e "empregado", respectivamente. Não use números de cardinalidade entre aspas: use os símbolos dos conectores.
+
+DESCRIÇÃO DO SISTEMA
+
+Um banco mantém informações sobre suas agências, clientes, empregados, contas, empréstimos e pagamentos de empréstimos.
+
+Cada agência é localizada em uma cidade e é identificada por um nome único. O banco controla os fundos de cada uma dessas agências.
+
+Os clientes do banco são identificados pelo número de seu seguro social. O banco mantém dados como nome, rua e cidade do cliente.
+
+Os clientes podem possuir contas e contrair empréstimos.
+
+O cliente pode estar associado a um bancário específico responsável por seu atendimento. Cada cliente pode não ter um bancário responsável ou ter apenas um. Um empregado do banco pode não atender clientes ou atender vários clientes.
+
+Os empregados do banco também são identificados por meio do número de seu seguro social. A administração do banco mantém o nome, o número de telefone e a data de contratação de cada empregado. Também mantém os nomes de seus dependentes. O tempo de trabalho do empregado é calculado a partir da data de contratação e da data atual.
+
+Cada conta possui um número único. O banco controla o saldo de cada conta.
+
+Um cliente pode não possuir contas ou possuir várias contas. Cada conta pertence a um ou mais clientes, podendo ser compartilhada.
+
+Um empréstimo é identificado por um número único. Para cada empréstimo, o banco mantém o montante emprestado. Cada empréstimo se origina em exatamente uma agência, que é responsável por ele. Uma agência pode não ter empréstimos registrados ou ser responsável por vários empréstimos.
+
+Um cliente pode não ter empréstimos ou ser devedor de vários empréstimos. Cada empréstimo tem um ou mais clientes devedores.
+
+Um empréstimo pode ainda não ter recebido pagamentos ou possuir vários pagamentos registrados. Cada pagamento pertence a exatamente um empréstimo e não possui existência independente dele. A data e o montante são registrados no pagamento de cada parcela. O número da parcela identifica um pagamento apenas dentro do empréstimo ao qual pertence e pode se repetir em empréstimos diferentes.
+
+Um empregado pode não possuir gerente imediato ou trabalhar para exatamente um gerente imediato. Um empregado, no papel de gerente, pode supervisionar vários empregados ou não supervisionar ninguém.

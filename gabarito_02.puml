@@ -1,0 +1,32 @@
+@startuml
+hide circle
+' Cenário 10 (Ramachandran et al.): projetos de pesquisa, adaptado ao recorte do experimento.
+' Excluído por estar fora do recorte (atributo de relacionamento): horas trabalhadas do estudante no projeto.
+' Sem entidade associativa; o muitos-para-muitos é um relacionamento direto.
+
+entity Professor {
+  id_professor <<PK>>
+  nome
+  endereco
+}
+
+note right of Professor
+  endereco: rua, cidade, cep
+end note
+
+entity Projeto {
+  id_projeto <<PK>>
+  titulo
+  duracao
+  areas_pesquisa <<multivalorado>>
+}
+
+entity Estudante {
+  id_estudante <<PK>>
+  nome
+  emails <<multivalorado>>
+}
+
+Professor ||--o{ Projeto : orienta
+Estudante }o--o{ Projeto : trabalha_em
+@enduml

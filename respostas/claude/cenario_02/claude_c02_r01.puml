@@ -1,0 +1,27 @@
+@startuml
+entity Professor {
+  <<PK>> codigo
+  nome
+  endereco
+}
+
+note right of Professor
+  endereco: rua, cidade, CEP
+end note
+
+entity ProjetoPesquisa {
+  <<PK>> codigo
+  titulo
+  duracao
+  <<multivalorado>> areaPesquisa
+}
+
+entity Estudante {
+  <<PK>> codigo
+  nome
+  <<multivalorado>> email
+}
+
+Professor ||--o{ ProjetoPesquisa : orienta
+Estudante }o--o{ ProjetoPesquisa : trabalha_em
+@enduml

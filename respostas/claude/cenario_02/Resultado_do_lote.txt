@@ -1,0 +1,367 @@
+﻿RELATÓRIO CONSOLIDADO DO LOTE
+============================================================
+
+RESULTADO INDIVIDUAL DE CADA ARQUIVO
+Arquivo              LLM  Nível  Compila  Avaliado  Nota     Pontos
+-------------------  ---  -----  -------  --------  -------  ------
+claude_c02_r01.puml  -    -      sim      sim       100.00%  44/44 
+claude_c02_r02.puml  -    -      sim      sim       100.00%  44/44 
+claude_c02_r03.puml  -    -      sim      sim       100.00%  44/44 
+claude_c02_r04.puml  -    -      sim      sim       100.00%  44/44 
+claude_c02_r05.puml  -    -      sim      sim       100.00%  44/44 
+claude_c02_r06.puml  -    -      sim      sim       100.00%  44/44 
+claude_c02_r07.puml  -    -      sim      sim       100.00%  44/44 
+claude_c02_r08.puml  -    -      sim      sim       100.00%  44/44 
+claude_c02_r09.puml  -    -      sim      sim       100.00%  44/44 
+claude_c02_r10.puml  -    -      sim      sim       100.00%  44/44 
+
+CAUSAS E DIFERENÇAS AGREGADAS
+Categoria                                 Arquivos afetados  Ocorrências
+----------------------------------------  -----------------  -----------
+Entidades omitidas                                        0            0
+Atributos omitidos                                        0            0
+Atributos simples agrupados em composto                   0            0
+Atributos compostos separados em simples                  0            0
+Relacionamentos omitidos                                  0            0
+Tipos de entidade incorretos                              0            0
+Tipos de atributo incorretos                              0            0
+Chaves primárias incorretas                               0            0
+Marcação multivalorada incorreta                          0            0
+Marcação composta incorreta                               0            0
+Marcação derivada incorreta                               0            0
+Cardinalidades incorretas                                 0            0
+Entidades extras                                          0            0
+Atributos extras                                          0            0
+Relacionamentos extras                                    0            0
+
+Arquivos afetados por causa:
+
+RESUMO POR GRUPO
+LLM  Nível  Exec.  Compila %  Aval.  Nota média  DP   Mín    Máx    Omis.  Simples/comp.  Comp./simples  Tipo  Card.  Extras  Rel. %  Card. %
+---  -----  -----  ---------  -----  ----------  ---  -----  -----  -----  -------------  -------------  ----  -----  ------  ------  -------
+-    -      10     100.0      10     100.0       0.0  100.0  100.0  0      0              0              0     0      0       100.0   100.0  
+
+Nota = pontos corretos / pontos máximos do gabarito × 100. Omis./Tipo/Card./Extras = média de falhas por diagrama avaliado. Simples/comp. = simples agrupados em composto; Comp./simples = composto separado em simples. Essas diferenças não são omissões/extras agregados.
+Rel. % = cobertura média; Card. % = acerto médio dos lados esperados; relacionamentos e cardinalidades também compõem a nota.
+
+DETALHAMENTO INDIVIDUAL
+
+--- cenario_02\claude_c02_r01.puml ---
+Compila no PlantUML: sim
+NOTA FINAL: 100.00% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 44 / 44
+
+Dicionário: versão 1.1 | SHA256 72a0a26b3e11ec00faa2ba637c4f9356c61f19a3bfa6b3d41af5569cbac122bf
+Entidades e atributos
+  [+] Professor <- Professor (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_professor <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - endereco <- endereco (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Projeto <- ProjetoPesquisa (sim. 1.00; sinônimo cadastrado) 16.00 / 16.00
+        tipo forte/fraca: ok
+        - id_projeto <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - titulo <- titulo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - duracao <- duracao (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - areas_pesquisa <- areaPesquisa (sim. 0.92; similaridade textual) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Estudante <- Estudante (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_estudante <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - emails <- email (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 2/2 | Omitidos: 0 | Extras: 0
+  Lados corretos: 4/4 | Cobertura: 100.0% | Acerto de cardinalidades: 100.0%
+  [+] Professor – Projeto (orienta) <- Professor – ProjetoPesquisa (orienta) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Professor=1..1, Projeto=0..N | avaliado: Professor=1..1, Projeto=0..N
+  [+] Estudante – Projeto (trabalha_em) <- Estudante – ProjetoPesquisa (trabalha_em) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Estudante=0..N, Projeto=0..N | avaliado: Estudante=0..N, Projeto=0..N
+
+--- cenario_02\claude_c02_r02.puml ---
+Compila no PlantUML: sim
+NOTA FINAL: 100.00% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 44 / 44
+
+Dicionário: versão 1.1 | SHA256 72a0a26b3e11ec00faa2ba637c4f9356c61f19a3bfa6b3d41af5569cbac122bf
+Entidades e atributos
+  [+] Professor <- Professor (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_professor <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - endereco <- endereco (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Projeto <- ProjetoPesquisa (sim. 1.00; sinônimo cadastrado) 16.00 / 16.00
+        tipo forte/fraca: ok
+        - id_projeto <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - titulo <- titulo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - duracao <- duracao (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - areas_pesquisa <- areaPesquisa (sim. 0.92; similaridade textual) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Estudante <- Estudante (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_estudante <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - emails <- email (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 2/2 | Omitidos: 0 | Extras: 0
+  Lados corretos: 4/4 | Cobertura: 100.0% | Acerto de cardinalidades: 100.0%
+  [+] Professor – Projeto (orienta) <- Professor – ProjetoPesquisa (orienta) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Professor=1..1, Projeto=0..N | avaliado: Professor=1..1, Projeto=0..N
+  [+] Estudante – Projeto (trabalha_em) <- Estudante – ProjetoPesquisa (trabalha_em) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Estudante=0..N, Projeto=0..N | avaliado: Estudante=0..N, Projeto=0..N
+
+--- cenario_02\claude_c02_r03.puml ---
+Compila no PlantUML: sim
+NOTA FINAL: 100.00% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 44 / 44
+
+Dicionário: versão 1.1 | SHA256 72a0a26b3e11ec00faa2ba637c4f9356c61f19a3bfa6b3d41af5569cbac122bf
+Entidades e atributos
+  [+] Professor <- Professor (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_professor <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - endereco <- endereco (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Projeto <- ProjetoPesquisa (sim. 1.00; sinônimo cadastrado) 16.00 / 16.00
+        tipo forte/fraca: ok
+        - id_projeto <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - titulo <- titulo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - duracao <- duracao (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - areas_pesquisa <- areaPesquisa (sim. 0.92; similaridade textual) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Estudante <- Estudante (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_estudante <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - emails <- email (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 2/2 | Omitidos: 0 | Extras: 0
+  Lados corretos: 4/4 | Cobertura: 100.0% | Acerto de cardinalidades: 100.0%
+  [+] Professor – Projeto (orienta) <- Professor – ProjetoPesquisa (orienta) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Professor=1..1, Projeto=0..N | avaliado: Professor=1..1, Projeto=0..N
+  [+] Estudante – Projeto (trabalha_em) <- Estudante – ProjetoPesquisa (trabalha_em) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Estudante=0..N, Projeto=0..N | avaliado: Estudante=0..N, Projeto=0..N
+
+--- cenario_02\claude_c02_r04.puml ---
+Compila no PlantUML: sim
+NOTA FINAL: 100.00% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 44 / 44
+
+Dicionário: versão 1.1 | SHA256 72a0a26b3e11ec00faa2ba637c4f9356c61f19a3bfa6b3d41af5569cbac122bf
+Entidades e atributos
+  [+] Professor <- Professor (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_professor <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - endereco <- endereco (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Projeto <- ProjetoPesquisa (sim. 1.00; sinônimo cadastrado) 16.00 / 16.00
+        tipo forte/fraca: ok
+        - id_projeto <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - titulo <- titulo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - duracao <- duracao (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - areas_pesquisa <- areaPesquisa (sim. 0.92; similaridade textual) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Estudante <- Estudante (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_estudante <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - emails <- email (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 2/2 | Omitidos: 0 | Extras: 0
+  Lados corretos: 4/4 | Cobertura: 100.0% | Acerto de cardinalidades: 100.0%
+  [+] Professor – Projeto (orienta) <- Professor – ProjetoPesquisa (orienta) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Professor=1..1, Projeto=0..N | avaliado: Professor=1..1, Projeto=0..N
+  [+] Estudante – Projeto (trabalha_em) <- Estudante – ProjetoPesquisa (trabalha_em) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Estudante=0..N, Projeto=0..N | avaliado: Estudante=0..N, Projeto=0..N
+
+--- cenario_02\claude_c02_r05.puml ---
+Compila no PlantUML: sim
+NOTA FINAL: 100.00% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 44 / 44
+
+Dicionário: versão 1.1 | SHA256 72a0a26b3e11ec00faa2ba637c4f9356c61f19a3bfa6b3d41af5569cbac122bf
+Entidades e atributos
+  [+] Professor <- Professor (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_professor <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - endereco <- endereco (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Projeto <- ProjetoPesquisa (sim. 1.00; sinônimo cadastrado) 16.00 / 16.00
+        tipo forte/fraca: ok
+        - id_projeto <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - titulo <- titulo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - duracao <- duracao (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - areas_pesquisa <- areaPesquisa (sim. 0.92; similaridade textual) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Estudante <- Estudante (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_estudante <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - emails <- email (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 2/2 | Omitidos: 0 | Extras: 0
+  Lados corretos: 4/4 | Cobertura: 100.0% | Acerto de cardinalidades: 100.0%
+  [+] Professor – Projeto (orienta) <- Professor – ProjetoPesquisa (orienta) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Professor=1..1, Projeto=0..N | avaliado: Professor=1..1, Projeto=0..N
+  [+] Estudante – Projeto (trabalha_em) <- Estudante – ProjetoPesquisa (trabalha_em) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Estudante=0..N, Projeto=0..N | avaliado: Estudante=0..N, Projeto=0..N
+
+--- cenario_02\claude_c02_r06.puml ---
+Compila no PlantUML: sim
+NOTA FINAL: 100.00% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 44 / 44
+
+Dicionário: versão 1.1 | SHA256 72a0a26b3e11ec00faa2ba637c4f9356c61f19a3bfa6b3d41af5569cbac122bf
+Entidades e atributos
+  [+] Professor <- Professor (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_professor <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - endereco <- endereco (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Projeto <- ProjetoDePesquisa (sim. 1.00; sinônimo cadastrado) 16.00 / 16.00
+        tipo forte/fraca: ok
+        - id_projeto <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - titulo <- titulo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - duracao <- duracao (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - areas_pesquisa <- areaDePesquisa (sim. 0.86; similaridade textual) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Estudante <- Estudante (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_estudante <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - emails <- email (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 2/2 | Omitidos: 0 | Extras: 0
+  Lados corretos: 4/4 | Cobertura: 100.0% | Acerto de cardinalidades: 100.0%
+  [+] Professor – Projeto (orienta) <- Professor – ProjetoDePesquisa (orienta) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Professor=1..1, Projeto=0..N | avaliado: Professor=1..1, Projeto=0..N
+  [+] Estudante – Projeto (trabalha_em) <- Estudante – ProjetoDePesquisa (trabalha_em) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Estudante=0..N, Projeto=0..N | avaliado: Estudante=0..N, Projeto=0..N
+
+--- cenario_02\claude_c02_r07.puml ---
+Compila no PlantUML: sim
+NOTA FINAL: 100.00% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 44 / 44
+
+Dicionário: versão 1.1 | SHA256 72a0a26b3e11ec00faa2ba637c4f9356c61f19a3bfa6b3d41af5569cbac122bf
+Entidades e atributos
+  [+] Professor <- Professor (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_professor <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - endereco <- endereco (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Projeto <- ProjetoPesquisa (sim. 1.00; sinônimo cadastrado) 16.00 / 16.00
+        tipo forte/fraca: ok
+        - id_projeto <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - titulo <- titulo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - duracao <- duracao (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - areas_pesquisa <- areaPesquisa (sim. 0.92; similaridade textual) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Estudante <- Estudante (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_estudante <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - emails <- email (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 2/2 | Omitidos: 0 | Extras: 0
+  Lados corretos: 4/4 | Cobertura: 100.0% | Acerto de cardinalidades: 100.0%
+  [+] Professor – Projeto (orienta) <- Professor – ProjetoPesquisa (orienta) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Professor=1..1, Projeto=0..N | avaliado: Professor=1..1, Projeto=0..N
+  [+] Estudante – Projeto (trabalha_em) <- Estudante – ProjetoPesquisa (trabalha_em) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Estudante=0..N, Projeto=0..N | avaliado: Estudante=0..N, Projeto=0..N
+
+--- cenario_02\claude_c02_r08.puml ---
+Compila no PlantUML: sim
+NOTA FINAL: 100.00% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 44 / 44
+
+Dicionário: versão 1.1 | SHA256 72a0a26b3e11ec00faa2ba637c4f9356c61f19a3bfa6b3d41af5569cbac122bf
+Entidades e atributos
+  [+] Professor <- Professor (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_professor <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - endereco <- endereco (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Projeto <- ProjetoPesquisa (sim. 1.00; sinônimo cadastrado) 16.00 / 16.00
+        tipo forte/fraca: ok
+        - id_projeto <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - titulo <- titulo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - duracao <- duracao (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - areas_pesquisa <- areaPesquisa (sim. 0.92; similaridade textual) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Estudante <- Estudante (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_estudante <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - emails <- email (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 2/2 | Omitidos: 0 | Extras: 0
+  Lados corretos: 4/4 | Cobertura: 100.0% | Acerto de cardinalidades: 100.0%
+  [+] Professor – Projeto (orienta) <- Professor – ProjetoPesquisa (orienta) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Professor=1..1, Projeto=0..N | avaliado: Professor=1..1, Projeto=0..N
+  [+] Estudante – Projeto (trabalha_em) <- Estudante – ProjetoPesquisa (trabalha_em) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Estudante=0..N, Projeto=0..N | avaliado: Estudante=0..N, Projeto=0..N
+
+--- cenario_02\claude_c02_r09.puml ---
+Compila no PlantUML: sim
+NOTA FINAL: 100.00% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 44 / 44
+
+Dicionário: versão 1.1 | SHA256 72a0a26b3e11ec00faa2ba637c4f9356c61f19a3bfa6b3d41af5569cbac122bf
+Entidades e atributos
+  [+] Professor <- Professor (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_professor <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - endereco <- endereco (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Projeto <- ProjetoPesquisa (sim. 1.00; sinônimo cadastrado) 16.00 / 16.00
+        tipo forte/fraca: ok
+        - id_projeto <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - titulo <- titulo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - duracao <- duracao (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - areas_pesquisa <- areaPesquisa (sim. 0.92; similaridade textual) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Estudante <- Estudante (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_estudante <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - emails <- email (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 2/2 | Omitidos: 0 | Extras: 0
+  Lados corretos: 4/4 | Cobertura: 100.0% | Acerto de cardinalidades: 100.0%
+  [+] Professor – Projeto (orienta) <- Professor – ProjetoPesquisa (orienta) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Professor=1..1, Projeto=0..N | avaliado: Professor=1..1, Projeto=0..N
+  [+] Estudante – Projeto (trabalha_em) <- Estudante – ProjetoPesquisa (trabalha_em) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Estudante=0..N, Projeto=0..N | avaliado: Estudante=0..N, Projeto=0..N
+
+--- cenario_02\claude_c02_r10.puml ---
+Compila no PlantUML: sim
+NOTA FINAL: 100.00% (atributos, entidades fracas, relacionamentos e cardinalidades)
+PONTOS: 44 / 44
+
+Dicionário: versão 1.1 | SHA256 72a0a26b3e11ec00faa2ba637c4f9356c61f19a3bfa6b3d41af5569cbac122bf
+Entidades e atributos
+  [+] Professor <- Professor (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_professor <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - endereco <- endereco (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Projeto <- ProjetoPesquisa (sim. 1.00; sinônimo cadastrado) 16.00 / 16.00
+        tipo forte/fraca: ok
+        - id_projeto <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - titulo <- titulo (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - duracao <- duracao (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - areas_pesquisa <- areaPesquisa (sim. 0.92; similaridade textual) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+  [+] Estudante <- Estudante (sim. 1.00; nome normalizado) 12.00 / 12.00
+        tipo forte/fraca: ok
+        - id_estudante <- codigo (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - nome <- nome (sim. 1.00; nome normalizado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+        - emails <- email (sim. 1.00; sinônimo cadastrado) [identificador=ok, multivalorado=ok, composto=ok, derivado=ok] +4.00
+
+Relacionamentos e cardinalidades (incluídos na nota)
+  Encontrados: 2/2 | Omitidos: 0 | Extras: 0
+  Lados corretos: 4/4 | Cobertura: 100.0% | Acerto de cardinalidades: 100.0%
+  [+] Professor – Projeto (orienta) <- Professor – ProjetoPesquisa (orienta) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Professor=1..1, Projeto=0..N | avaliado: Professor=1..1, Projeto=0..N
+  [+] Estudante – Projeto (trabalha_em) <- Estudante – ProjetoPesquisa (trabalha_em) lados corretos: 2/2 | pontos: 2/2
+        gabarito: Estudante=0..N, Projeto=0..N | avaliado: Estudante=0..N, Projeto=0..N
